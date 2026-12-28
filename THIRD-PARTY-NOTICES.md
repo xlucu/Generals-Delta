@@ -2,6 +2,27 @@
 
 These notices accompany the Android release. The engine license and EA additional terms are in LICENSE.md. Other component notices are also retained in the corresponding source archive.
 
+## Android accounts
+
+The Android client uses AndroidX Credentials 1.5.0 and Credentials Play
+Services Auth 1.5.0 from the Android Open Source Project for account
+selection. AndroidX is available under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+Google sign-in also uses Google's Google ID library 1.1.1 and Google Play
+services. See [Google's Android sign-in documentation](https://developer.android.com/identity/sign-in/credential-manager-siwg).
+Google and Android are trademarks of Google LLC.
+
+## Android NDK math library
+
+The arm64 Android engine statically links math routines from the Android NDK
+(`aarch64-linux-android/libm.a`) to keep game calculations consistent across devices.
+NDK r27b (27.1.12297006) and r27d (27.3.13750724) supply the same arm64 archive
+and the same license notices. Contributors include the Android Open Source
+Project, Sun Microsystems, Inc. and Arm Limited.
+
+The complete, unmodified NDK sysroot notices are in
+`assets/licenses/Android-NDK-sysroot-NOTICE.txt` inside the APK and in
+`android/app/src/main/assets/licenses/Android-NDK-sysroot-NOTICE.txt` in the source tree.
+
 ## GameSpy SDK
 
 BSD 3-Clause License

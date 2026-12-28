@@ -1,45 +1,91 @@
-# HQ General
+<p align="center">
+  <img src="brand/banner.svg" width="100%" alt="Generals Δ for Android — Take command. Anywhere.">
+</p>
 
-EA has not endorsed and does not support this product.
+<p align="center">
+  <strong>Generals Δ</strong> brings <em>Zero Hour</em> to Android with touch controls, ranked 1v1 and team voice.<br>
+  Formerly <strong>HQ General</strong> · Built by <a href="https://github.com/xlucu">Xlucu</a>
+</p>
 
-I started HQ General because I love playing *Command & Conquer: Generals – Zero Hour* and wanted to play it on my phone. The Android port keeps the original game's battles and adds touch controls for selecting an army, giving orders and managing production on a small screen. — Xlucu
+<p align="center">
+  <a href="https://github.com/xlucu/HQ-General/releases/latest/download/HQ-General.apk"><img src="brand/download.svg" width="268" alt="Download the signed Android APK for Generals Δ 1.1.0"></a>
+</p>
 
-**[Download HQ General for Android](https://github.com/xlucu/HQ-General/releases/latest/download/HQ-General.apk)** · [Release notes](https://github.com/xlucu/HQ-General/releases/latest) · [Download the corresponding source](https://github.com/xlucu/HQ-General/releases/latest/download/HQ-General-source.zip)
+<p align="center">
+  <a href="RELEASE-NOTES.md"><strong>What’s new</strong></a> ·
+  <a href="ONLINE.md"><strong>Online guide</strong></a> ·
+  <a href="https://github.com/xlucu/HQ-General/releases/latest/download/HQ-General-source.zip">Source</a> ·
+  <a href="https://github.com/xlucu/HQ-General/releases/latest/download/SHA256SUMS.txt">SHA-256</a>
+</p>
 
-## Install on Android
+> **Bring your own game files.** You need both *Generals* and *Zero Hour* from your PC installation. The APK does not include retail game data.
 
-You need a 64-bit ARM Android device (Android 7.0 or later) with Vulkan 1.1 support, and your own supported PC installation of both *Generals* and *Zero Hour*. The download contains the Android application. You supply the original game data.
+## Start playing
 
-1. On your phone, put both PC game folders inside one parent folder. Keep the files and subfolders in their original layout.
-2. Install the APK and open **HQ General**. Tap **Choose game folder**, select the parent folder and allow access. The importer searches its subfolders, checks the files and prepares the game. Give it time to finish on the first launch.
-3. **Read the touch guide before your first match.** From the main menu, open **Android settings → Controls → Guide: Simplified → Read offline**. Start with camera movement, selection and the command ring. You can also choose **Save PDF locally** to keep the guide on your phone. For the second preset, open **Guide: Advanced**.
+Use a **64-bit ARM phone** with **Android 7.0 or newer**, **Vulkan 1.1** and an up-to-date Android System WebView.
 
-## Android settings
+1. **Copy both game folders** into one parent folder on your phone. Keep their contents and subfolders intact.
+2. **[Install the APK](https://github.com/xlucu/HQ-General/releases/latest/download/HQ-General.apk)** and open Generals Δ. Tap **Choose game folder**, select the parent folder and allow access. Let the first import finish.
+3. **Learn the controls** in **Android settings → Controls → Guide: Simplified → Read offline**. Start with the camera, unit selection and command ring. You can play offline without an account.
 
-| Open | What you can do |
+<details>
+<summary><strong>Updating from HQ General or a test build?</strong></summary>
+
+Install the APK over the previous public release. Keep your app data. The download still uses the filename <code>HQ-General.apk</code> so existing links continue to work.
+
+The separate online test app keeps its own saves and sign-in key. Check your profile access in the new app before removing a test installation. If Google linking is available, make sure your profile shows <strong>Google linked</strong> before relying on it for recovery.
+
+</details>
+
+## Play together
+
+Open **Multiplayer → Online** on each phone. Use the same release, map and game data. The lobby connects Android players directly from the game without an external VPN. PC cross-play is unavailable.
+
+| Play style | How to start |
 | --- | --- |
-| **Display** | Adjust the view, split-screen layout, frame-rate target and thermal settings. The renderer can target 60 FPS while the simulation runs at 30 updates per second. Large battles may run more slowly. |
-| **Language** | Choose from 15 interface languages. Restart the game to apply your selection. Voice audio follows the installed game data. |
-| **Controls** | Choose a touch preset, edit gesture assignments, configure keyboard and mouse input, and save up to three production groups for each building type in each army. The illustrated guides cover the command ring, drawing a route, the Humvee joystick and recalling groups. |
-| **Play online** | Read the step-by-step phone multiplayer guide, including how to set up the virtual network and find the host's address. |
-| **Game maintenance** | Schedule a file check and repair for the next launch, or export a diagnostic report when troubleshooting. |
-| **Add a map** | Import a skirmish map or a ZIP map pack from your phone. The touch guide also explains the folder layout. |
+| **With friends** | Tap **Create room**, choose 2–8 seats and set an optional password. Share the eight-character code privately. Friends tap **Join by code**. |
+| **Casual or ranked 1v1** | Open **Quick play** and select at least 8 of 12 maps. Guests can play casual matches. Sign in for ranked play and monthly and all-time standings. |
+| **Team voice** | Tap the microphone beside the aircraft. Teammates select **My team** on the same numbered team. Choose **Everyone** to talk with opponents on that channel. Tap again to mute. |
+| **Local network** | On the same LAN, open **Multiplayer → Network**. |
 
-## Multiplayer
+**Lost connection?** Keep the match open. Your phone can retry for up to 45 seconds from the last confirmed progress. Recovery depends on the network and available orders. A unanimous removal vote can end the wait early. [Read the multiplayer guide →](ONLINE.md)
 
-HQ General multiplayer is **Android phone to Android phone**. PC players cannot join these matches. Use the same HQ General version and map on every phone.
+## Command by touch
 
-On the same local network, use the game's **Multiplayer → Network** menu. To play from different homes today, the in-game guide walks each player through **ZeroTier One** and **Direct Connect**. Start with **Android settings → Play online**. The host shares the host phone's ZeroTier IPv4 address privately with the other players.
+<img align="right" src="brand/mark.png" width="108" alt="Generals Δ Humvee app icon">
 
-We want players to be able to connect from inside HQ General without installing a separate networking app. If you or your group can **rent servers and provide the project with hosting**, please email Xlucu with the available regions, bandwidth and hosting term. With hosting in place, we can develop and test the service. This is a future project, and hosting offers do not grant gameplay perks.
+Draw a route for your army, hold a production button to queue units, or steer a selected Humvee with the joystick. Hold a number for **0.25 seconds** at the default speed to assign a group. Tap it to recall the group.
 
-## Platforms and contact
+Both **Simplified** and **Advanced** guides are available offline in **15 languages**. Open **Android settings → Controls** to edit gestures or save a guide as a PDF.
 
-This release is for **Android only**. An iOS version is planned for the future.
+<details>
+<summary><strong>Display, language, maps and maintenance</strong></summary>
 
-- **Bugs and suggestions:** [Open a GitHub issue](https://github.com/xlucu/HQ-General/issues). For a bug, include your phone model, Android version, HQ General version and the steps that reproduce it.
-- **Private contact and hosting offers:** [xlucugamer@gmail.com](mailto:xlucugamer@gmail.com).
+| Android settings | What you can change |
+| --- | --- |
+| **Display** | Adjust the view, split-screen layout, frame rate and thermal settings. Rendering can target 60 FPS while simulation runs at 30 updates per second. Large battles can slow down. |
+| **Language** | Follow the system language or choose one of 15 languages. Restart for in-game text and fonts. Reconnection notices follow your selection. Most lobby controls use English or Arabic. |
+| **Controls** | Customize keyboard and mouse controls and save up to three production groups per building type for each army. |
+| **Play online** | Read the in-app multiplayer guide in your language. |
+| **Add a map** | Import a skirmish map or ZIP map pack. |
+| **Game maintenance** | Schedule a file check and repair on the next launch or export a diagnostic report. |
 
-## Credits and licensing
+</details>
 
-Xlucu leads the Android gameplay design, engine adaptation and integration for HQ General. This work builds on Electronic Arts' released engine, community Android and renderer ports, and community fixes. See the [development history](CHANGELOG.md), [credits](CREDITS.md) and the [engine license and EA additional terms](LICENSE.md). HQ General is a free, non-commercial community project. Original game assets and trademarks belong to their respective owners.
+## Community
+
+> I started this project because I love *Zero Hour* and wanted to play it on my phone. — **Xlucu**
+
+**Server capacity.** We estimate that our current free hosting can support **around 50 online matches per day across all players**, assuming 30-minute 1v1 games. Longer matches, larger rooms and voice relayed through the server can reduce that number.
+
+If you can provide hosting, [email Xlucu](mailto:xlucugamer@gmail.com) with the available regions, bandwidth and duration. Hosting support gives no in-game advantages.
+
+[Report a problem](https://github.com/xlucu/HQ-General/issues/new/choose) with your phone model, Android version, game version and steps to reproduce it. Keep room codes, passwords and account details private.
+
+## Source and credits
+
+The [latest release](https://github.com/xlucu/HQ-General/releases/latest) includes the signed app, **[HQ-General-source.zip](https://github.com/xlucu/HQ-General/releases/latest/download/HQ-General-source.zip)** with the matching engine source and `BUILD.md`, and [SHA256SUMS.txt](https://github.com/xlucu/HQ-General/releases/latest/download/SHA256SUMS.txt). GitHub’s automatic archives contain this documentation and artwork only.
+
+Xlucu leads the Android adaptation. It builds on Electronic Arts’ released engine, community ports and [contributions from other developers](CREDITS.md). Generals Δ is a free, independent, non-commercial project. Original game assets and trademarks belong to their respective owners. **EA has not endorsed and does not support this product.**
+
+[Changelog](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Credits](CREDITS.md) · [Engine license and EA additional terms](LICENSE.md) · [Third-party notices](THIRD-PARTY-NOTICES.md)

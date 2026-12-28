@@ -1,5 +1,28 @@
 # Android release history
 
+## 1.1.0 · Generals Δ for Android
+
+The first Android release with a built-in online lobby. See [the release notes](RELEASE-NOTES.md) and [community contributions](CREDITS.md#generals-online).
+
+- HQ General now appears as **Generals Δ** with a Humvee icon and matching transparent home screen widget.
+- The skippable parachute intro now includes a voice and title card for “Generals Delta. Take command. Anywhere.” The original opening movie still comes from the player's game files.
+- Tap your profile at the top of the lobby for friends and rankings. A gold dot opens Friends directly. Profiles show **0.1** until the first ranked result.
+- Rendering pauses while Android opens a document picker and resumes once the game surface is ready again.
+- Open **Multiplayer → Online** to play. Android settings retains the guide. Match setup now has a **Send** button above the keyboard.
+- The lobby profile shows ratings and supports friend requests, blocking, friends-only messages and a choice of eight insignias or a custom photo. The Google account link has a visible label.
+- Tap the microphone to choose **My team** or **Everyone**. A globe indicates the cross-team channel. Tap once to mute.
+- Create or join a room to enter the map and army screen. Filter public rooms, invite friends, or play casual and ranked 1v1 Quick Match. Select at least 8 of 12 maps. Compare monthly and all-time Elo.
+- The engine checks ARM64 simulation compatibility before a match. All phones should use the same release.
+- The Vulkan renderer copies graphics and compute pipeline handles under lock and now saves the first entry in its state cache.
+- A second interruption before the first game update can be retried. Rejoining a room no longer restores an expired match seat. Ten connection notices follow the selected language across 15 languages.
+- The game can reserve a disconnected player's seat for up to 45 seconds from the last confirmed progress. Reconnecting phones try to catch up using recent orders. Recovery depends on the connection and the available command history.
+- Compatible servers send public room changes as they happen. Older servers retain seven-second refreshes.
+- Idle lobby connections close after 35 seconds in the background. Returning to the lobby reconnects automatically. The change does not apply to a player in match setup, matchmaking or a game.
+- Lobby and room lists transfer fewer repeated entries. During games the server groups changes to displayed ping values, while seat and connection changes still arrive immediately.
+- Hold a number for a quarter of a second to assign a group at the default speed. Tap the number to recall it.
+- In team matches, **Withdraw** transfers units, buildings and money to the first surviving ally. **Surrender** removes the army without a transfer.
+- The multiplayer guide covers the new controls and lobby in all 15 interface languages.
+
 ## 1.0.1-adaptive.1 · November 24, 2026
 
 First public release under the HQ General name, maintained by Xlucu.
