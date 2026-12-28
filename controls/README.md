@@ -37,4 +37,4 @@ In the game, go to **Android settings → Controls**, open **Guide: Simplified**
 
 These web guides cover Generals Δ 1.1.0. The bundled 2.3.0 manuals still list 500 ms for saving a group. In 1.1.0, that is the slow setting. The default is 250 ms.
 
-[Installation](../README.md#start-playing) · [Multiplayer and voice](../ONLINE.md) · [Report a problem](https://github.com/xlucu/HQ-General/issues/new/choose)
+[Installation](../README.md#start-playing) · [Multiplayer and voice](../ONLINE.md) · [Report a problem](https://github.com/xlucu/Generals-Delta/issues/new/choose)
