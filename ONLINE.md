@@ -177,4 +177,4 @@ A result requires both engines to report the same match start, map fingerprint, 
 
 The game follows the phone's primary language when supported and otherwise uses English. Switch back to **System language** in Android settings at any time. Guides and Android settings update immediately. Restart the game to change native text and fonts. Connection recovery notices follow your language. Most other room controls use English or Arabic.
 
-See [privacy and account data](PRIVACY.md) or [report a problem](https://github.com/xlucu/HQ-General/issues). Keep passwords and private keys out of public reports.
+See [privacy and account data](PRIVACY.md) or [report a problem](https://github.com/xlucu/Generals-Delta/issues). Keep passwords and private keys out of public reports.

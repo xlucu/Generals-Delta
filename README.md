@@ -4,19 +4,24 @@
 
 <p align="center">
   <strong>Generals Δ</strong> brings <em>Zero Hour</em> to Android with touch controls, ranked 1v1 and team voice.<br>
-  Formerly <strong>HQ General</strong> · Built by <a href="https://github.com/xlucu">Xlucu</a>
+  Free community project by <a href="https://github.com/xlucu">Xlucu</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/xlucu/HQ-General/releases/latest/download/HQ-General.apk"><img src="brand/download.svg" width="268" alt="Download the signed Android APK for Generals Δ 1.1.0"></a>
+  <a href="https://github.com/xlucu/Generals-Delta/releases/latest/download/HQ-General.apk"><img src="brand/download.svg" width="268" alt="Download the signed Android APK for Generals Δ 1.1.0"></a>
 </p>
 
 <p align="center">
   <a href="RELEASE-NOTES.md"><strong>What’s new</strong></a> ·
   <a href="ONLINE.md"><strong>Online guide</strong></a> ·
-  <a href="https://github.com/xlucu/HQ-General/releases/latest/download/HQ-General-source.zip">Source</a> ·
-  <a href="https://github.com/xlucu/HQ-General/releases/latest/download/SHA256SUMS.txt">SHA-256</a>
+  <a href="https://github.com/xlucu/Generals-Delta/releases/latest/download/HQ-General-source.zip">Source</a> ·
+  <a href="https://github.com/xlucu/Generals-Delta/releases/latest/download/SHA256SUMS.txt">SHA-256</a>
 </p>
+
+> [!IMPORTANT]
+> **We strongly recommend reading the [touch controls guide](controls/README.md) before your first match.** Try moving the camera with two fingers, selecting units with one and holding a selected unit to open the command ring. Practice these gestures in a skirmish first.
+>
+> [English](controls/simplified-en.md) · [العربية](controls/simplified-ar.md) · **[All 15 languages · Simplified and Advanced](controls/README.md)**
 
 > **Bring your own game files.** You need both *Generals* and *Zero Hour* from your PC installation. The APK does not include retail game data.
 
@@ -25,11 +30,11 @@
 Use a **64-bit ARM phone** with **Android 7.0 or newer**, **Vulkan 1.1** and an up-to-date Android System WebView.
 
 1. **Copy both game folders** into one parent folder on your phone. Keep their contents and subfolders intact.
-2. **[Install the APK](https://github.com/xlucu/HQ-General/releases/latest/download/HQ-General.apk)** and open Generals Δ. Tap **Choose game folder**, select the parent folder and allow access. Let the first import finish.
+2. **[Install the APK](https://github.com/xlucu/Generals-Delta/releases/latest/download/HQ-General.apk)** and open Generals Δ. Tap **Choose game folder**, select the parent folder and allow access. Let the first import finish.
 3. **Learn the controls** in **Android settings → Controls → Guide: Simplified → Read offline**. Start with the camera, unit selection and command ring. You can play offline without an account.
 
 <details>
-<summary><strong>Updating from HQ General or a test build?</strong></summary>
+<summary><strong>Updating from a previous release or a test build?</strong></summary>
 
 Install the APK over the previous public release. Keep your app data. The download still uses the filename <code>HQ-General.apk</code> so existing links continue to work.
 
@@ -56,7 +61,7 @@ Open **Multiplayer → Online** on each phone. Use the same release, map and gam
 
 Draw a route for your army, hold a production button to queue units, or steer a selected Humvee with the joystick. Hold a number for **0.25 seconds** at the default speed to assign a group. Tap it to recall the group.
 
-Both **Simplified** and **Advanced** guides are available offline in **15 languages**. Open **Android settings → Controls** to edit gestures or save a guide as a PDF.
+[Read both touch guides in all 15 languages](controls/README.md) or use the illustrated guides offline. Open **Android settings → Controls** to edit gestures or save a guide as a PDF.
 
 <details>
 <summary><strong>Display, language, maps and maintenance</strong></summary>
@@ -80,11 +85,11 @@ Both **Simplified** and **Advanced** guides are available offline in **15 langua
 
 If you can provide hosting, [email Xlucu](mailto:xlucugamer@gmail.com) with the available regions, bandwidth and duration. Hosting support gives no in-game advantages.
 
-[Report a problem](https://github.com/xlucu/HQ-General/issues/new/choose) with your phone model, Android version, game version and steps to reproduce it. Keep room codes, passwords and account details private.
+[Report a problem](https://github.com/xlucu/Generals-Delta/issues/new/choose) with your phone model, Android version, game version and steps to reproduce it. Keep room codes, passwords and account details private.
 
 ## Source and credits
 
-The [latest release](https://github.com/xlucu/HQ-General/releases/latest) includes the signed app, **[HQ-General-source.zip](https://github.com/xlucu/HQ-General/releases/latest/download/HQ-General-source.zip)** with the matching engine source and `BUILD.md`, and [SHA256SUMS.txt](https://github.com/xlucu/HQ-General/releases/latest/download/SHA256SUMS.txt). GitHub’s automatic archives contain this documentation and artwork only.
+The [latest release](https://github.com/xlucu/Generals-Delta/releases/latest) includes the signed app, **[HQ-General-source.zip](https://github.com/xlucu/Generals-Delta/releases/latest/download/HQ-General-source.zip)** with the matching engine source and `BUILD.md`, and [SHA256SUMS.txt](https://github.com/xlucu/Generals-Delta/releases/latest/download/SHA256SUMS.txt). GitHub’s automatic archives contain this documentation and artwork only.
 
 Xlucu leads the Android adaptation. It builds on Electronic Arts’ released engine, community ports and [contributions from other developers](CREDITS.md). Generals Δ is a free, independent, non-commercial project. Original game assets and trademarks belong to their respective owners. **EA has not endorsed and does not support this product.**
 
