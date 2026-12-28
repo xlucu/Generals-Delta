@@ -1,0 +1,56 @@
+name: Report a problem
+description: Help reproduce a problem in Generals Δ on Android.
+title: "[Android] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. Leave out room codes, passwords, private messages and account details. Review any screenshots or reports before attaching them.
+  - type: input
+    id: device
+    attributes:
+      label: Phone model and Android version
+      placeholder: "Infinix X6873, Android 16"
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Generals Δ version
+      placeholder: "1.1.0, public release"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did this happen?
+      options:
+        - Installation or game import
+        - Display or performance
+        - Controls or language
+        - Offline game
+        - Local network
+        - Online lobby or matchmaking
+        - Online match or reconnection
+        - Voice or chat
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include the map and number of players if relevant. For connection issues, mention Wi-Fi or mobile data and whether other phones stayed connected.
+      placeholder: |
+        1. Open…
+        2. Choose…
+        3. Wait until…
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+      description: Include the exact error text if you saw one, and how often the problem occurs.
+    validations:
+      required: true
