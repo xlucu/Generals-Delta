@@ -20,7 +20,7 @@ Administrative sign-in uses a separate Google web client. Google receives the si
 
 ## Availability and technical support
 
-After a lobby connection failure the app may check the public map catalog for a confirmed daily request limit. This check uses the configured service and does not send game credentials, room codes or chat. The app formats the reset in the phone’s time zone. Contact technical support opens your email app with the project address. You decide what to include and whether to send it. If you send an email, the recipient will see your sender address and its contents.
+After a lobby connection failure the app may request the public map catalog to check service availability. This check uses the configured service and does not send game credentials, room codes or chat. Contact technical support opens your email app with the project address. You decide what to include and whether to send it. If you send an email, the recipient will see your sender address and its contents.
 
 ## Online play
 
@@ -65,7 +65,7 @@ For access, correction or deletion requests, email [xlucugamer@gmail.com](mailto
 
 ### الخرائط واللعب الجماعي
 
-عند تعذّر الاتصال بالردهة، قد يفحص التطبيق فهرس الخرائط العام للتأكد من بلوغ الحد اليومي للخدمة. لا يرسل الفحص بيانات الدخول أو رموز الغرف أو المحادثات. يُعرض وقت التجدد بتوقيت هاتفك. يفتح زر التواصل تطبيق البريد بعنوان المشروع. أنت تختار ما تكتبه وما إذا كنت سترسله. عند الإرسال يرى المستلم عنوان بريدك ومحتوى الرسالة.
+عند تعذّر الاتصال بالردهة، قد يفحص التطبيق فهرس الخرائط العام للتحقق من توفر الخدمة. لا يرسل الفحص بيانات الدخول أو رموز الغرف أو المحادثات. يفتح زر التواصل تطبيق البريد بعنوان المشروع. أنت تختار ما تكتبه وما إذا كنت سترسله. عند الإرسال يرى المستلم عنوان بريدك ومحتوى الرسالة.
 
 قد يتحقق التطبيق من الخرائط المعتمدة وينزّل الملفات الناقصة والمعاينات عند توفر اتصال، مما قد يستهلك بيانات الهاتف. بعد التشغيل الأول، يمكن لأندرويد جدولة الفحص في الخلفية بعد إعادة تشغيل الجهاز. يُستخدم إذن بدء التشغيل للحفاظ على هذه الجدولة. لا يفتح التطبيق نفسه عند الإقلاع. لا تتطلب التنزيلات حسابًا ولا ترفع خرائطك الخاصة. يتحقق التطبيق من بصمة الملفات قبل تفعيلها ويحتفظ بالخرائط الشخصية.
 

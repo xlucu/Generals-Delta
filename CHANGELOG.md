@@ -1,11 +1,18 @@
 # Android release history
 
+## 1.2.1 · Smaller Android download
+
+[Release notes](RELEASE-NOTES.md) · [العربية](RELEASE-NOTES.md#العربية)
+
+- The signed APK is now 119.4 MB, down from 229.1 MB. It keeps both offline guides in all 15 languages. The guides and fonts share repeated data, and the animated background uses lossless WebP.
+- Download **Generals.apk** and install it over your existing public app. The Android package and signing certificate are unchanged.
+- The 1.2.0 game engine and combat rules are unchanged.
+
 ## 1.2.0 · The Command Update
 
-[Release notes](RELEASE-NOTES.md) · [العربية](RELEASE-NOTES.md#العربية) · [Detailed changes to units and buildings](PATCH-NOTES.md)
+[Release on GitHub](https://github.com/xlucu/Generals-Delta/releases/tag/v1.2.0-android.1) · [Detailed changes to units and buildings](PATCH-NOTES.md)
 
 - Browse a redesigned lobby with room filters, a resizable player and chat area, and a separate portrait layout. The sign-in screen adds an animated valley scene and audio transitions.
-- A confirmed daily request limit shows the next reset in the phone’s time zone. Contact technical support by email from that notice. No message is sent automatically.
 - Online play requires a Google-linked profile. The lobby includes in-game support and reports. The Android guides explain how to restore a previously linked profile.
 - Customize button positions, scale and opacity. Separate the number row and add saved groups to a selection. Use touch, mouse, keyboard or both peripherals. Touch hosts can restrict their room and players can review mixed-control pairings.
 - Spectators can zoom out farther, inspect players and compare two armies. Defeated players join the observer channel with the microphone muted.

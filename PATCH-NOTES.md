@@ -1,6 +1,6 @@
 # Generals Δ 1.2.0 · Unit and balance changes
 
-[العربية](#العربية) · [Android release notes](RELEASE-NOTES.md) · [Search all 65 in English or Arabic](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/Changes.html)
+[العربية](#العربية) · [Android release notes](RELEASE-NOTES.md) · [Search all 65 in English or Arabic](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.1-android.1/Changes.html)
 
 The numbers below follow the [Generals Online announcement](https://www.generals.online/updates/121826). The Android update adapts 65 items from [TheSuperHackers’ GeneralsGamePatch2 1.1.0](https://github.com/TheSuperHackers/GeneralsGamePatch2/compare/1.0.1...1.1.0), including 14 adjustments and 51 fixes. The two version numbers belong to different projects. Each source link opens the relevant contribution. Some items combine more than one change.
 
@@ -103,7 +103,7 @@ The numbers below follow the [Generals Online announcement](https://www.generals
 
 تضم نسخة أندرويد **1.2.0** البنود الـ65 من تصحيح المجتمع **1.1.0**، منها 14 تعديلًا و51 إصلاحًا. يطابق ترتيبها [إعلان Generals Online](https://www.generals.online/ar/updates/121826)، وتفتح الأرقام في عمود المصدر تفاصيل المساهمات على GitHub. حدّثوا كل الهواتف قبل اللعب معًا واحتفظوا بنسخة احتياطية من ملفات الحفظ القديمة.
 
-[تنزيل الدليل التفاعلي بالعربية والإنجليزية](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/Changes.html) · افتح الملف المحمّل في المتصفح للتصفية حسب الجيش أو نوع التغيير أو اسم الوحدة.
+[تنزيل الدليل التفاعلي بالعربية والإنجليزية](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.1-android.1/Changes.html) · افتح الملف المحمّل في المتصفح للتصفية حسب الجيش أو نوع التغيير أو اسم الوحدة.
 
 
 ### أمريكا

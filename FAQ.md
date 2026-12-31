@@ -14,12 +14,12 @@ Keep the two original game folders together under one parent folder. In **Choose
 Keep it installed. Back up important saves, check which Google account is linked and install the new public APK over the public app. Let the importer finish. If asked, select your original files again. Save files created under older rules may not resume correctly after a balance update.
 
 **Why are there two icons, or why did Android refuse an update?**  
-A separate test build keeps its own storage. A linked player profile does not transfer local saves. Do not clear storage or remove the older installation to resolve an unexpected signing conflict. Check that you downloaded **HQ-General.apk** from [the public release](https://github.com/xlucu/Generals-Delta/releases/tag/v1.2.0-android.1) and report the exact error.
+A separate test build keeps its own storage. A linked player profile does not transfer local saves. Do not clear storage or remove the older installation to resolve an unexpected signing conflict. Check that you downloaded **Generals.apk** from [the public release](https://github.com/xlucu/Generals-Delta/releases/tag/v1.2.1-android.1) and report the exact error.
 
 ## Online play
 
 **What if the online service is temporarily unavailable?**  
-When the lobby confirms that the free daily request limit was reached, it shows the next reset in your phone’s time zone. [Cloudflare resets the request counter at 00:00 UTC](https://developers.cloudflare.com/workers/platform/limits/). Try again after that time. Other service issues can still delay access. The **Contact technical support** button opens your email app. Send only the details you choose. If you have no mail app, use [the project email](mailto:xlucugamer@gmail.com).
+We use free servers with limited capacity.
 
 For other failures, including a weak connection or an unconfirmed service error, the app offers a normal retry. During a match, keep it open for recovery. You can play offline with imported files.
 
@@ -53,7 +53,7 @@ For a personal account question, a disputed result or a player report, use **Pla
 ## العربية
 
 **ماذا أفعل إذا توقفت خدمة الأونلاين مؤقتًا؟**  
-عندما تتأكد الردهة من نفاد حصة الطلبات المجانية، تظهر ساعة التجدد حسب توقيت هاتفك. تعيد [Cloudflare](https://developers.cloudflare.com/workers/platform/limits/) ضبط العداد عند منتصف الليل بالتوقيت العالمي. يمكنك المحاولة بعد هذا الموعد، وقد تتأخر عودة الخدمة لأسباب أخرى. يفتح زر «تواصل مع الدعم الفني» تطبيق البريد، وأنت تقرر ما إذا كنت سترسل الرسالة. إذا لم يكن لديك تطبيق بريد فاستخدم [بريد المشروع](mailto:xlucugamer@gmail.com).
+نعتمد على خوادم مجانية محدودة.
 
 إذا لم يتأكد سبب الانقطاع تظهر رسالة إعادة المحاولة العادية. أثناء المباراة أبقها مفتوحة لمحاولة الاستعادة. يمكنك اللعب دون إنترنت بالملفات المستوردة.
 

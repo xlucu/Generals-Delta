@@ -1,4 +1,4 @@
-# Generals Δ online · Android 1.2.0
+# Generals Δ online · Android 1.2.1
 
 [العربية](#العربية) · [Installation](README.md) · [Controls](controls/README.md) · [Ranked](RANKED.md) · [Maps](MAPS.md) · [Spectating](SPECTATOR.md) · [Help](FAQ.md)
 

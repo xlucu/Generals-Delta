@@ -1,17 +1,17 @@
-# Generals Δ 1.2.0 · The Command Update
+# Generals Δ 1.2.1 · Smaller Android download
 
-[العربية](#العربية) · [Download the Android APK](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General.apk) · [22-second preview](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/command-preview.mp4) · [All 65 gameplay changes](PATCH-NOTES.md) · [Search in English or Arabic](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/Changes.html)
+[العربية](#العربية) · [Download the Android APK](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.1-android.1/Generals.apk) · [22-second preview](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.1-android.1/command-preview.mp4) · [All 65 gameplay changes](PATCH-NOTES.md) · [Search in English or Arabic](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.1-android.1/Changes.html)
+
+**119.4 MB instead of 229.1 MB.** The APK is 48% smaller. Both offline guides are still available in all 15 languages. The app stores repeated guide and font data once and uses lossless WebP for the animated background. The game engine and rules are unchanged from 1.2.0.
 
 ## Before you install
 
-- The public app is **1.2.0, build 69**. Install it over the public **1.1.0** and keep your data. A separate test app stores its own local saves. Keep a backup of older saves and replays because compatibility is unverified.
+- The public app is **1.2.1, build 70**. Install **Generals.apk** over the public **1.2.0** or **1.1.0** without uninstalling the app. A separate test app stores its own local saves. Keep a backup of older saves and replays because compatibility is unverified.
 - New players need their own PC copies of **Generals** and **Zero Hour**. The minimum device is an ARM64 Android 7.0 phone with Vulkan 1.1 and an up-to-date System WebView. [Installation and controls](README.md#start-playing).
-- **Update every phone before a match.** The combat rules changed. Seeing a room does not guarantee that different builds can play together.
-- **Online play now requires a Google-linked profile.** To restore a linked player, leave the name blank and choose the original Google account. Offline play remains available without signing in.
+- **Use the same version on every phone.** Seeing a room does not guarantee that different builds can play together.
+- **Online play requires a Google-linked profile.** To restore a linked player, leave the name blank and choose the original Google account. Offline play remains available without signing in.
 
-## What changed
-
-**Know when to retry.** When the lobby confirms the daily request limit, it shows the next reset in local time. The technical support button opens a new email for you to review and send. Other network errors keep the usual retry message.
+## Included from the Command Update
 
 **Find a room faster.** The blue [lobby](ONLINE.md) adapts to portrait and landscape. Search by map, room or player. Filter for open seats, expand chat or inspect the host’s rules before joining. The sign-in screen has a new animated backdrop and audio transitions.
 
@@ -25,13 +25,13 @@
 
 ## العربية
 
-**التحديث 1.2.0 لأندرويد** · [تنزيل التطبيق](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General.apk) · [طريقة التثبيت](README-AR.md) · [دليل التعديلات التفاعلي](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/Changes.html)
+**التحديث 1.2.1 لأندرويد** · [تنزيل التطبيق](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.1-android.1/Generals.apk) · [طريقة التثبيت](README-AR.md) · [دليل التعديلات التفاعلي](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.1-android.1/Changes.html)
 
-عند تأكيد نفاد الحصة اليومية، تعرض الردهة موعد التجدد بتوقيت هاتفك. يفتح زر الدعم الفني تطبيق البريد دون إرسال تلقائي. تبقى رسالة إعادة المحاولة العادية عند انقطاع الإنترنت أو تعذّر تأكيد السبب.
+**صار حجم التنزيل 119.4 ميغابايت بدل 229.1، أي أقل بنحو 48%.** ما زال الدليلان المبسّط والمتقدم متاحين دون إنترنت بـ15 لغة. يخزّن التطبيق الأجزاء المتكررة من الخطوط والأدلة مرة واحدة، ويضغط صور الخلفية المتحركة دون فقدان الجودة. بقي محرك اللعبة وقواعد القتال كما في 1.2.0.
 
-ثبّت التحديث فوق الإصدار العام 1.1.0 واحتفظ ببيانات التطبيق. لنسخة الاختبار ملفاتها المستقلة. احتفظ بنسخة احتياطية من ملفات الحفظ القديمة، فتوافقها لم يُختبر. للتثبيت الجديد تحتاج إلى ملفات لعبتي Generals وZero Hour الأصليتين من الكمبيوتر.
+ثبّت ملف **Generals.apk** فوق الإصدار العام 1.2.0 أو 1.1.0 دون حذف التطبيق أو مسح بياناته. لنسخة الاختبار ملفاتها المستقلة. احتفظ بنسخة احتياطية من ملفات الحفظ القديمة، فتوافقها لم يُختبر. للتثبيت الجديد تحتاج إلى ملفات لعبتي Generals وZero Hour الأصليتين من الكمبيوتر.
 
-**حدّثوا جميع الهواتف قبل اللعب معًا** لأن قواعد المعركة تغيّرت. يتطلب الأونلاين حساب Google مرتبطًا بملف لاعب. لاستعادة حساب مرتبط اترك حقل الاسم فارغًا واختر حساب Google الأصلي. اللعب دون اتصال لا يتطلب تسجيل الدخول.
+**استخدموا الإصدار نفسه على جميع الهواتف قبل اللعب معًا.** يتطلب الأونلاين حساب Google مرتبطًا بملف لاعب. لاستعادة حساب مرتبط اترك حقل الاسم فارغًا واختر حساب Google الأصلي. اللعب دون اتصال لا يتطلب تسجيل الدخول.
 
 - **[الردهة](ONLINE.md#العربية)** تتكيّف مع الوضعين الطولي والعرضي. ابحث عن غرفة أو لاعب، وراجع شروط الغرفة قبل الانضمام. أضفنا خلفية متحركة وانتقالات صوتية لشاشة الدخول.
 - **[التحكم](controls/advanced-ar.md)** يتيح تعديل أماكن الأزرار وأحجامها وشفافيتها وفصل الأرقام. استخدم **+** لإضافة مجموعة محفوظة إلى التحديد. يمكن استخدام الماوس ولوحة المفاتيح معًا أو منفصلين، ويختار لاعب اللمس قبول المواجهات المختلطة.
@@ -42,9 +42,9 @@
 
 ## Downloads and verification
 
-[Signed app](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General.apk) · [Corresponding source and build instructions](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General-source.zip) · [SHA-256 checksums](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/SHA256SUMS.txt)
+[Signed app](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.1-android.1/Generals.apk) · [Corresponding source and build instructions](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.1-android.1/Generals-source.zip) · [SHA-256 checksums](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.1-android.1/SHA256SUMS.txt)
 
-Download **HQ-General-source.zip** for the Android and engine code. The automatic archives contain documentation and artwork. The preview uses sample rooms, names and latency values.
+Download **Generals-source.zip** for the Android and engine code. The automatic archives contain documentation and artwork. The preview uses sample rooms, names and latency values.
 
 Android signing certificate SHA-256 `832c8ea6358d0b2445e985d2459644f73f535ddfcd8f9636ec089e8c46062649`
 
