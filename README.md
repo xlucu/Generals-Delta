@@ -43,7 +43,7 @@
 | [Download maps](MAPS.md) | Select separate map pools for casual and ranked play. Approved maps and previews can arrive in the background. Downloads may use mobile data. |
 | [Customize your controls](controls/README.md) | Move, resize or fade touch buttons. Recall groups, combine selections or play with a mouse, keyboard or both. |
 | [Watch a battle](SPECTATOR.md) | Zoom out, compare two armies or hide the panels. Observers and defeated players share their own voice channel. |
-| [Read all 65 gameplay changes](PATCH-NOTES.md) | Check what changed for the Microwave Tank, Helix and other units. The Android version is 1.2.0. The community patch it adapts is 1.1.0. |
+| [Read all 65 gameplay changes](PATCH-NOTES.md) | [Search in English or Arabic](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/Changes.html). The list follows Generals Online’s announcement. The Android update adapts GeneralsGamePatch2 1.1.0 by TheSuperHackers. |
 
 <table>
 <tr><td width="50%"><a href="brand/filters.jpg"><img alt="Room filters" src="brand/filters.jpg"></a><br><strong>Find a room</strong></td><td width="50%"><a href="brand/room.jpg"><img alt="Match setup" src="brand/room.jpg"></a><br><strong>Choose armies and teams</strong></td></tr>

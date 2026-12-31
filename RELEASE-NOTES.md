@@ -1,6 +1,6 @@
 # Generals Δ 1.2.0 · The Command Update
 
-[العربية](#العربية) · [Download the Android APK](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General.apk) · [22-second preview](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/command-preview.mp4) · [All 65 gameplay changes](PATCH-NOTES.md)
+[العربية](#العربية) · [Download the Android APK](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General.apk) · [22-second preview](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/command-preview.mp4) · [All 65 gameplay changes](PATCH-NOTES.md) · [Search in English or Arabic](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/Changes.html)
 
 ## Before you install
 
@@ -21,11 +21,11 @@
 
 **Choose your maps.** [Casual and ranked](MAPS.md) have independent lists. Approved maps and previews can download in the background. Downloads may use mobile data. If a ranked opponent drops, keep the match open. A verified one-sided timeout can count as a loss. If both sides lose connection and play cannot resume, neither side loses points. [How ranked recovery works](RANKED.md#disconnects).
 
-**65 community gameplay changes.** The Microwave Tank’s visible heat ring now matches its damage radius. A Helix can use its first bomb as soon as the upgrade finishes. Map signals are capped at five per player. Read the [14 adjustments and 51 fixes](PATCH-NOTES.md) adapted from [GeneralsGamePatch2](https://github.com/TheSuperHackers/GeneralsGamePatch2/compare/1.0.1...1.1.0) following the [Generals Online announcement](https://www.generals.online/updates/121826).
+**65 community gameplay changes.** The list follows the [Generals Online announcement](https://www.generals.online/updates/121826). The Microwave Tank’s visible heat ring now matches its damage radius. A Helix can use its first bomb as soon as the upgrade finishes. Map signals are capped at five per player. Read the [14 adjustments and 51 fixes](PATCH-NOTES.md) adapted from [GeneralsGamePatch2](https://github.com/TheSuperHackers/GeneralsGamePatch2/compare/1.0.1...1.1.0).
 
 ## العربية
 
-**التحديث 1.2.0 لأندرويد** · [تنزيل التطبيق](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General.apk) · [طريقة التثبيت](README-AR.md) · [دليل التعديلات التفاعلي](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/Changes-AR.html)
+**التحديث 1.2.0 لأندرويد** · [تنزيل التطبيق](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General.apk) · [طريقة التثبيت](README-AR.md) · [دليل التعديلات التفاعلي](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/Changes.html)
 
 عند تأكيد نفاد الحصة اليومية، تعرض الردهة موعد التجدد بتوقيت هاتفك. يفتح زر الدعم الفني تطبيق البريد دون إرسال تلقائي. تبقى رسالة إعادة المحاولة العادية عند انقطاع الإنترنت أو تعذّر تأكيد السبب.
 
@@ -38,7 +38,7 @@
 - **[المشاهد](SPECTATOR.md#العربية)** يمكنه توسيع مجال الرؤية والمقارنة بين لاعبين وإخفاء الأدوات. تُكتم الميكروفونات عند الهزيمة، ويمكن إعادة تشغيلها في قناة المشاهدين فقط.
 - **[الخرائط](MAPS.md#العربية)** لها قائمتان مستقلتان للعادي والمصنّف، ويمكن تنزيل الخرائط المعتمدة ومعايناتها في الخلفية. قد يستهلك التنزيل بيانات الهاتف.
 - **[المصنّف](RANKED.md#العربية)** قد يحتسب خسارة للطرف المنقطع وحده بعد التحقق وانتهاء مهلة العودة. إذا انقطع الطرفان وتعذّر استئناف المباراة، فلا يخسر أيّ منهما نقاطًا.
-- **[التوازن والإصلاحات](PATCH-NOTES.md#العربية)** تشمل 65 بندًا منها مطابقة حلقة دبابة المايكرويف لمدى الضرر، وتجهيز القنبلة الأولى للهليكس فور اكتمال الترقية، وتحديد إشارات الخريطة بخمس لكل لاعب.
+- **[التوازن والإصلاحات](PATCH-NOTES.md#العربية)** تشمل 65 بندًا نشرها [Generals Online](https://www.generals.online/ar/updates/121826) وكيّفناها لأندرويد من عمل [TheSuperHackers](https://github.com/TheSuperHackers/GeneralsGamePatch2/compare/1.0.1...1.1.0). من بينها مطابقة حلقة دبابة المايكرويف لمدى الضرر، وتجهيز القنبلة الأولى للهليكس فور اكتمال الترقية، وتحديد إشارات الخريطة بخمس لكل لاعب.
 
 ## Downloads and verification
 
