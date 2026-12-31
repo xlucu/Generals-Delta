@@ -1,47 +1,53 @@
-# Generals Δ 1.1.0 for Android
+# Generals Δ 1.2.0 · The Command Update
 
-**Generals Δ 1.1.0** lets you host a match, find a ranked opponent and talk to your team without leaving the game.
+[العربية](#العربية) · [Download the Android APK](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General.apk) · [22-second preview](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/command-preview.mp4) · [All 65 gameplay changes](PATCH-NOTES.md)
 
-> [!IMPORTANT]
-> **We strongly recommend reading the [touch controls guide](controls/README.md) before your first match.** Try moving the camera with two fingers, selecting units with one and holding a selected unit to open the command ring. Practice these gestures in a skirmish first.
->
-> [English](controls/simplified-en.md) · [العربية](controls/simplified-ar.md) · **[All 15 languages · Simplified and Advanced](controls/README.md)**
+## Before you install
 
-## Install or update
+- The public app is **1.2.0, build 69**. Install it over the public **1.1.0** and keep your data. A separate test app stores its own local saves. Keep a backup of older saves and replays because compatibility is unverified.
+- New players need their own PC copies of **Generals** and **Zero Hour**. The minimum device is an ARM64 Android 7.0 phone with Vulkan 1.1 and an up-to-date System WebView. [Installation and controls](README.md#start-playing).
+- **Update every phone before a match.** The combat rules changed. Seeing a room does not guarantee that different builds can play together.
+- **Online play now requires a Google-linked profile.** To restore a linked player, leave the name blank and choose the original Google account. Offline play remains available without signing in.
 
-Download **HQ-General.apk** from the [release assets](https://github.com/xlucu/Generals-Delta/releases/latest). You need an ARM64 phone with Android 7.0 or newer, Vulkan 1.1 and an up-to-date System WebView.
+## What changed
 
-- **New players** need their own PC game files for both *Generals* and *Zero Hour*. Copy both folders into one parent folder, tap **Choose game folder** and select that parent. Start with **Android settings → Controls → Guide: Simplified → Read offline**.
-- **Returning players** can install over the previous public release. Keep your app data. The separate test app stores its own saves and device sign-in key.
-- **Playing with friends?** Update every phone to this release and use the same maps and game files. Multiplayer connects Android phones only.
+**Know when to retry.** When the lobby confirms the daily request limit, it shows the next reset in local time. The technical support button opens a new email for you to review and send. Other network errors keep the usual retry message.
 
-## Meet in the lobby
+**Find a room faster.** The blue [lobby](ONLINE.md) adapts to portrait and landscape. Search by map, room or player. Filter for open seats, expand chat or inspect the host’s rules before joining. The sign-in screen has a new animated backdrop and audio transitions.
 
-Open **Multiplayer → Online**. Create a room for 2–8 players or join with an eight-character code. Add a password for a private match. The lobby works without an external VPN.
+**Choose how you play.** Move and resize touch buttons, set their opacity and split the number row. Use **+** to add another saved group to the selection. Mouse and keyboard can work together or separately. Touch hosts can restrict their room and touch players can review a mixed-control offer. [15 control guides](controls/README.md).
 
-- **Quick Match** offers casual and ranked 1v1. Choose at least 8 of 12 maps. Guests can play casual matches. Sign in for monthly and all-time Elo and recent results.
-- **Profiles** support avatars, friends, invitations, blocking and messages between friends. Where Google linking is available, check for **Google linked** before relying on it for account recovery.
-- **Voice chat** starts from the microphone beside the aircraft. Choose **My team** or **Everyone**. Players hear others on the same channel. Tap again to mute.
-- **Team play** gives you two ways to leave. **Withdraw** transfers units, buildings and funds to the surviving ally named on screen. **Surrender** removes your army.
+**Watch the whole battle.** [Observers](SPECTATOR.md) can zoom farther out, compare two players and hide the panels. Defeat mutes your microphone and moves you to the observer channel. Unmute there to speak with other observers.
 
-## Controls and match stability
+**Choose your maps.** [Casual and ranked](MAPS.md) have independent lists. Approved maps and previews can download in the background. Downloads may use mobile data. If a ranked opponent drops, keep the match open. A verified one-sided timeout can count as a loss. If both sides lose connection and play cannot resume, neither side loses points. [How ranked recovery works](RANKED.md#disconnects).
 
-Hold a number for a quarter of a second at the default setting to save a group. Tap to recall it. Hold a production button to queue units. In match setup, **Send** now sits above the keyboard.
+**65 community gameplay changes.** The Microwave Tank’s visible heat ring now matches its damage radius. A Helix can use its first bomb as soon as the upgrade finishes. Map signals are capped at five per player. Read the [14 adjustments and 51 fixes](PATCH-NOTES.md) adapted from [GeneralsGamePatch2](https://github.com/TheSuperHackers/GeneralsGamePatch2/compare/1.0.1...1.1.0) following the [Generals Online announcement](https://www.generals.online/updates/121826).
 
-If the connection drops, **keep the match open**. The phone can try again even after an interrupted return. Recovery depends on the network and retained orders. It can take up to 45 seconds from the last confirmed progress. A unanimous removal vote can end the wait early. The game waits for fresh match updates before confirming that you are back.
+## العربية
 
-The engine checks simulation compatibility before a match. Vulkan fixes cover concurrent use of graphics pipelines and writes to the state cache. Ten recovery notices follow the selected language across all 15 supported languages. Most other lobby controls use English or Arabic.
+**التحديث 1.2.0 لأندرويد** · [تنزيل التطبيق](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General.apk) · [طريقة التثبيت](README-AR.md) · [دليل التعديلات التفاعلي](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/Changes-AR.html)
 
-## Community hosting
+عند تأكيد نفاد الحصة اليومية، تعرض الردهة موعد التجدد بتوقيت هاتفك. يفتح زر الدعم الفني تطبيق البريد دون إرسال تلقائي. تبقى رسالة إعادة المحاولة العادية عند انقطاع الإنترنت أو تعذّر تأكيد السبب.
 
-We estimate **around 50 online matches per day across all players** on our current free hosting, assuming 30-minute 1v1 games. Longer matches, more players or relayed voice can reduce capacity. If you can provide hosting, [contact Xlucu](mailto:xlucugamer@gmail.com) with the regions, bandwidth and duration you can offer. Hosting support gives no in-game advantages.
+ثبّت التحديث فوق الإصدار العام 1.1.0 واحتفظ ببيانات التطبيق. لنسخة الاختبار ملفاتها المستقلة. احتفظ بنسخة احتياطية من ملفات الحفظ القديمة، فتوافقها لم يُختبر. للتثبيت الجديد تحتاج إلى ملفات لعبتي Generals وZero Hour الأصليتين من الكمبيوتر.
 
-## Source and acknowledgments
+**حدّثوا جميع الهواتف قبل اللعب معًا** لأن قواعد المعركة تغيّرت. يتطلب الأونلاين حساب Google مرتبطًا بملف لاعب. لاستعادة حساب مرتبط اترك حقل الاسم فارغًا واختر حساب Google الأصلي. اللعب دون اتصال لا يتطلب تسجيل الدخول.
 
-Use **HQ-General-source.zip** for the matching engine source and build instructions. **SHA256SUMS.txt** contains the checksums for both downloads. GitHub’s automatic archives contain the repository documentation and artwork only.
+- **[الردهة](ONLINE.md#العربية)** تتكيّف مع الوضعين الطولي والعرضي. ابحث عن غرفة أو لاعب، وراجع شروط الغرفة قبل الانضمام. أضفنا خلفية متحركة وانتقالات صوتية لشاشة الدخول.
+- **[التحكم](controls/advanced-ar.md)** يتيح تعديل أماكن الأزرار وأحجامها وشفافيتها وفصل الأرقام. استخدم **+** لإضافة مجموعة محفوظة إلى التحديد. يمكن استخدام الماوس ولوحة المفاتيح معًا أو منفصلين، ويختار لاعب اللمس قبول المواجهات المختلطة.
+- **[المشاهد](SPECTATOR.md#العربية)** يمكنه توسيع مجال الرؤية والمقارنة بين لاعبين وإخفاء الأدوات. تُكتم الميكروفونات عند الهزيمة، ويمكن إعادة تشغيلها في قناة المشاهدين فقط.
+- **[الخرائط](MAPS.md#العربية)** لها قائمتان مستقلتان للعادي والمصنّف، ويمكن تنزيل الخرائط المعتمدة ومعايناتها في الخلفية. قد يستهلك التنزيل بيانات الهاتف.
+- **[المصنّف](RANKED.md#العربية)** قد يحتسب خسارة للطرف المنقطع وحده بعد التحقق وانتهاء مهلة العودة. إذا انقطع الطرفان وتعذّر استئناف المباراة، فلا يخسر أيّ منهما نقاطًا.
+- **[التوازن والإصلاحات](PATCH-NOTES.md#العربية)** تشمل 65 بندًا منها مطابقة حلقة دبابة المايكرويف لمدى الضرر، وتجهيز القنبلة الأولى للهليكس فور اكتمال الترقية، وتحديد إشارات الخريطة بخمس لكل لاعب.
 
-[Generals Online](https://www.generals.online/about) inspired the mobile lobby, [Quick Match map selection and monthly ratings](https://www.generals.online/updates/081326). Thank you to **tintinhamans** for the [tree rendering](https://github.com/community-outpost/genonline-client/commit/01cdd0cade9fcfc25b98e60c7919e078715744a6) and [Overlord rider](https://github.com/community-outpost/genonline-client/commit/03b457c42c285c9ff9da931e99e01e0ed5183443) fixes carried forward from our earlier build. The importer also retains selected [GeneralsGamePatch2](https://github.com/TheSuperHackers/GeneralsGamePatch2) changes by TheSuperHackers. Generals Δ runs its own Android service with separate accounts and rankings. There is no PC cross-play.
+## Downloads and verification
 
-[Online guide](ONLINE.md) · [Privacy](PRIVACY.md) · [Credits](CREDITS.md) · [Report a problem](https://github.com/xlucu/Generals-Delta/issues) · [Contact Xlucu](mailto:xlucugamer@gmail.com)
+[Signed app](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General.apk) · [Corresponding source and build instructions](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General-source.zip) · [SHA-256 checksums](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/SHA256SUMS.txt)
 
-This is a free, independent modification of the released engine. EA has not endorsed and does not support this product. [Engine license and EA additional terms](LICENSE.md).
+Download **HQ-General-source.zip** for the Android and engine code. The automatic archives contain documentation and artwork. The preview uses sample rooms, names and latency values.
+
+Android signing certificate SHA-256 `832c8ea6358d0b2445e985d2459644f73f535ddfcd8f9636ec089e8c46062649`
+
+[Help](FAQ.md) · [Report a problem](https://github.com/xlucu/Generals-Delta/issues/new/choose) · [Privacy](PRIVACY.md) · [Credits](CREDITS.md) · [License and additional terms](LICENSE.md)
+
+Free, independent Android modification. EA has not endorsed and does not support this product. Generals Δ runs its own service. There is no PC cross-play.

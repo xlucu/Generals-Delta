@@ -1,17 +1,30 @@
 # Guia de toque - Simplificado
 
-[Todos os idiomas](README.md) · [Avançado](advanced-pt-BR.md) · Generals Δ 1.1.0
+[Todos os idiomas](README.md) · [Avançado](advanced-pt-BR.md) · Generals Δ 1.2.0
 
 > [!IMPORTANT]
 > Recomendamos muito que você leia este guia antes da primeira partida. Treine em uma escaramuça para aprender a mover a câmera, selecionar unidades e abrir o menu radial.
 
-[Câmera](#guide-1) · [Seleção](#guide-4) · [Halo e cancelamento](#guide-9) · [Grupos](#guide-12) · [Dirigir um Humvee](#drive)
+[Câmera](#guide-1) · [Seleção](#guide-4) · [Halo e cancelamento](#guide-9) · [Grupos](#guide-12) · [Dirigir um Humvee](#drive) · [Layout dos botões](#layout)
 
 ## Antes de começar
 
 Abra Configurações > Controles > Guia: Simplificado ou Avançado. Escolha o idioma e depois Ler offline ou Salvar PDF. Os manuais descrevem os perfis fixos; Controles aplicados mostra a configuração ativa e os comandos do objeto selecionado. O idioma do guia não altera as vozes.
 
 <a name="guide-1"></a>
+
+<a name="layout"></a>
+
+## Layout dos botões
+
+**Configurações do Android → Controles → Layout dos botões**
+
+Arraste um botão para movê-lo e use dois dedos para ajustar o tamanho. Separe os números para posicionar cada um e salve. Você pode restaurar um botão ou o layout inteiro da orientação atual.
+
+- **Tamanho** · 50–200%
+- **Opacidade** · 0–100%
+- **Separar números** ↔ **Agrupar números**
+- **Redefinir botão** · **Redefinir tudo** · **Salvar**
 
 ## Câmera
 
@@ -119,6 +132,22 @@ Somente comandos suportados pelas unidades selecionadas aparecem no halo. Um bul
 
 Os números de grupo 1–10 e + permanecem disponíveis sem seleção. Salve uma fábrica de tanques em um número para recuperá-la e treinar unidades rapidamente. O 10 exibido representa o grupo original 0.
 
+### Grupos de controle · 1–10
+
+**Configurações do Android → Controles → Grupos de controle 1–10**
+
+Toque em um número para definir sua função. A primeira opção atribui o número a uma unidade ou estrutura sem número. A segunda seleciona todas as unidades do tipo escolhido a cada vez.
+
+**Escolher unidades e edifícios**
+
+Escolha o exército, o general e o número. Defina de 1 a 99 por tipo ou use **∞** para selecionar todos os correspondentes. Com quantidade fixa, a reposição preenche as vagas ao chamar o grupo usando unidades disponíveis, sem produzir outras.
+
+- **− / +** · 1–99
+- **∞** · Todos do tipo
+- **↻** · Repor perdas ao chamar o grupo
+
+Na partida, segure o número com uma seleção para atribuí-la ou sem seleção para liberá-lo. A nova função vale quando o número é liberado ou o grupo inteiro é perdido.
+
 ## Tropas e aeronaves
 
 **Gesto:** Toque no botão Exército uma vez para unidades na tela ou duas vezes em 350 ms para todo o mapa. Use o botão Aeronave da mesma maneira. Ambos os botões funcionam sem uma seleção existente.
@@ -129,11 +158,11 @@ Os números de grupo 1–10 e + permanecem disponíveis sem seleção. Salve uma
 
 ## Modo +
 
-**Gesto:** Toque em + ao lado dos grupos e, em seguida, toque em unidades ou números de grupo para adicioná-los. Toque em + novamente para sair do modo de adição. Voltar cancela as visualizações e limpa a seleção.
+Toque em + ao lado dos grupos e, em seguida, toque em unidades ou números de grupo para adicioná-los. Toque em + novamente para sair do modo de adição. Voltar cancela as visualizações e limpa a seleção.
 
-**Resultado:** Enquanto + estiver ativo, os toques em terreno vazio não emitem ordens de movimento.
+Enquanto + estiver ativo, os toques em terreno vazio não emitem ordens de movimento.
 
-**Exemplo:** Adicione dois soldados a um tanque.
+Selecione o grupo 1, ative **+** e toque em 2. Os dois grupos permanecem selecionados. Desative **+** antes de dar uma ordem no terreno.
 
 ## Produção e encontro
 
@@ -203,9 +232,9 @@ Selecione pelo menos um Humvee. Você só pode adicionar ambulâncias à seleç�
 
 ## Predefinições de produção
 
-**Gesto:** Salve até três por exército/tipo de fábrica; edite ordem, quantidades e nome; toque na fábrica selecionada.
+Abra Grupos de produção em Controles ou pressione o botão de aumentar volume 4 vezes rapidamente na partida. Troque o general ou prédio no topo. Ajuste a quantidade com +/− (segure para repetir). Toque no retrato para detalhes ou no lápis para renomear. Ordene e salve. Toque para produzir ou segure para editar. Os recursos e a fila limitam o pedido. Na vertical, se as duas fileiras estiverem cheias, procure Parar no cabeçalho do painel do trator ou do operário.
 
-**Resultado:** Aceitação parcial legal em ordem salva; sem distribuição ou repetição automática.
+Aceitação parcial legal em ordem salva; sem distribuição ou repetição automática.
 
 ## Controle personalizado
 
@@ -215,19 +244,23 @@ Selecione pelo menos um Humvee. Você só pode adicionar ambulâncias à seleç�
 
 ## Teclado e mouse
 
-**Gesto:** Selecione após conectar; Leikeze alemão/QWERTZ independe do idioma; não troque Y/Z duas vezes.
+Configurações do Android → Controles → Teclado e mouse. Escolha o general, o prédio ou a unidade e depois a ação. Toque numa letra de A–Z ou pressione a tecla. Confirme a troca se necessário. Escolha toque, mouse, teclado ou ambos. Com ambos, oculte os botões Android para usar a barra de PC com microfone. Configure separadamente os botões laterais 4 e 5 do mouse para comandos globais.
 
-**Resultado:** Perda libera teclas e prévias, volta ao toque salvo sem Stop; reconectar não seleciona automaticamente.
+Desconectar solta as teclas. Com um dispositivo o toque continua. Só os tipos permitidos no início são reativados.
 
-**Exemplo:** Continue por toque após perder mouse e selecione dispositivos manualmente depois.
+Role listas com a roda. Como espectador, arraste com o botão direito para parar de seguir e mover a câmera.
 
 ## Chat e desconexões
 
-No multijogador, toque no balão, escolha Todos ou Aliados, digite e envie. Fechar ou Voltar fecha a entrada. A tela de desconexão possui chat e botões de votação próprios; Voltar fecha primeiro sua entrada. Um jogador desconectado pode não receber mensagens. Grupos e contadores de diagnóstico ficam ocultos nessa tela. As medições não comprovam quem causou a falha.
+Para jogar online, vincule seu perfil a uma Conta do Google. Quando solicitado, escolha o nome que os outros jogadores verão (até 20 caracteres). No multijogador, toque no balão, escolha Todos ou Aliados, digite e envie. Fechar ou Voltar fecha a entrada. A tela de desconexão possui chat e botões de votação próprios; Voltar fecha primeiro sua entrada. Um jogador desconectado pode não receber mensagens. Grupos e contadores de diagnóstico ficam ocultos nessa tela. As medições não comprovam quem causou a falha.
+
+Na horizontal, o chat fica abaixo da lista de jogadores, ao lado da tabela de salas. Se a altura for pequena, as linhas formam dois grupos lado a lado. Na vertical, alterne entre as abas. Toque no título para ampliar o painel e em Voltar para retornar. Arraste a divisória para ajustar o tamanho ou toque duas vezes para restaurá-lo. Role a lista ou busque por sala, mapa ou jogador. Ordene ou filtre os resultados. Ao abreviar nomes, o jogo prioriza indicações como 3v3 e FFA.
+
+[Online](../ONLINE.md) · [Maps](../MAPS.md) · [Ranked](../RANKED.md) · [Observer](../SPECTATOR.md)
 
 ## Botões do celular e menus
 
-Durante uma partida em primeiro plano, pressione e solte Aumentar volume três vezes em 1,2 segundo para abrir a qualidade da conexão. Cada pressão dura no máximo 500 ms; segurar não vale. O volume continua funcionando normalmente. Voltar fecha primeiro esse painel. Arraste listas na vertical para rolar sem selecionar; toque numa linha para escolhê-la. Os guias rolam verticalmente.
+Durante uma partida em primeiro plano, pressione e solte Aumentar volume três vezes em 1,6 segundo para abrir a qualidade da conexão. Cada pressão dura no máximo 500 ms; segurar não vale. O volume continua funcionando normalmente. Voltar fecha primeiro esse painel. Arraste listas na vertical para rolar sem selecionar; toque numa linha para escolhê-la. Os guias rolam verticalmente. Tab abre e fecha a lista de jogadores. F10 ou três toques em aumentar volume em 1,6 s abrem o ping e os detalhes. Quatro toques rápidos abrem os grupos de produção. Um traço indica ausência de dados. O servidor precisa oferecer os FPS dos demais.
 
 ## Habilidades do general
 
@@ -236,7 +269,7 @@ Toque no botão estrela para abrir as habilidades do seu comandante militar. Toq
 ## Adicionar mapa
 
 1. Salve o arquivo .map ou .zip no celular. Mantenha as imagens e os outros arquivos do mapa juntos no ZIP.
-2. No jogo, abra as configurações do Android e toque em Adicionar mapa.
+2. Configurações do Android / Ferramentas / Adicionar mapa
 3. Em Downloads, toque e segure um arquivo para selecionar vários mapas ou escolha um ZIP. Guarde cada mapa e seus arquivos em uma pasta separada dentro do ZIP.
 4. Quando o nome aparecer, feche e reabra o jogo. Escolha Escaramuça e selecione o mapa.
 

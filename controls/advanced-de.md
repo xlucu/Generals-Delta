@@ -1,15 +1,28 @@
 # Touch-Anleitung - Erweitert
 
-[Alle Sprachen](README.md) · [Einfach](simplified-de.md) · Generals Δ 1.1.0
+[Alle Sprachen](README.md) · [Einfach](simplified-de.md) · Generals Δ 1.2.0
 
 > [!IMPORTANT]
 > Wir empfehlen dringend, diese Anleitung vor dem ersten Spiel zu lesen. Übe im Gefecht, die Kamera zu bewegen, Einheiten auszuwählen und das Ringmenü zu öffnen.
 
-[Kamera](#guide-1) · [Auswahl](#guide-4) · [Ringmenü](#guide-9) · [Kontrollgruppen](#guide-12) · [Humvee steuern](#drive)
+[Kamera](#guide-1) · [Auswahl](#guide-4) · [Ringmenü](#guide-9) · [Kontrollgruppen](#guide-12) · [Humvee steuern](#drive) · [Tastenlayout](#layout)
 
 ## Bevor es losgeht
 
 Öffne Einstellungen > Steuerung > Anleitung: Vereinfacht oder Erweitert. Wähle die Sprache und anschließend Offline lesen oder PDF speichern. Die Handbücher beschreiben feste Vorgaben; Angewendete Steuerung zeigt die aktive Belegung und Befehle des ausgewählten Objekts. Die Sprache des Handbuchs ändert keine Stimmen.
+
+<a name="layout"></a>
+
+## Tastenlayout
+
+**Android-Einstellungen → Steuerung → Tastenlayout**
+
+Ziehe eine Taste an die gewünschte Stelle und ändere ihre Größe mit zwei Fingern. Trenne die Ziffern, um sie einzeln anzuordnen, und speichere das Layout. Du kannst eine Taste oder das ganze Layout für die aktuelle Ausrichtung zurücksetzen.
+
+- **Größe** · 50–200%
+- **Deckkraft** · 0–100%
+- **Ziffern trennen** ↔ **Ziffern gruppieren**
+- **Taste zurücksetzen** · **Alles zurücksetzen** · **Speichern**
 
 ## Eigene Steuerung
 
@@ -61,6 +74,22 @@ Im Heiligenschein werden nur Befehle angezeigt, die von den ausgewählten Einhei
 
 Die Gruppennummern 1–10 und + bleiben ohne Auswahl verfügbar. Speichern Sie eine Panzerfabrik unter einer Nummer, um sie zurückzurufen und Einheiten schnell auszubilden. Die angezeigte Zahl 10 repräsentiert die ursprüngliche Gruppe 0.
 
+### Steuergruppen · 1–10
+
+**Android-Einstellungen → Steuerung → Steuergruppen 1–10**
+
+Nummer antippen und Rolle wählen. Die erste Option belegt die Nummer mit einer unnummerierten Einheit oder einem Gebäude. Die zweite wählt stets alle Einheiten des Typs.
+
+**Einheiten und Gebäude wählen**
+
+Wähle Armee, General und Nummer. Lege pro Typ 1–99 oder **∞** für alle passenden Einheiten fest. Bei einer festen Anzahl kann die Gruppe beim Aufruf aus verfügbaren Einheiten ergänzt werden. Dabei werden keine Einheiten produziert.
+
+- **− / +** · 1–99
+- **∞** · Alle passenden
+- **↻** · Verluste beim Aufruf ersetzen
+
+Nummer gedrückt halten, um die Auswahl für diese Partie zuzuweisen. Ohne Auswahl wird die Nummer frei. Neue Rollen gelten nach der Freigabe oder dem Verlust der ganzen Gruppe.
+
 ## Kampftruppen und Flugzeuge
 
 **Geste:** Tippen Sie einmal auf die Armee-Schaltfläche für Einheiten auf dem Bildschirm oder zweimal innerhalb von 350 ms für die gesamte Karte. Verwenden Sie die Flugzeugtaste auf die gleiche Weise. Beide Schaltflächen funktionieren auch ohne bestehende Auswahl.
@@ -71,11 +100,11 @@ Die Gruppennummern 1–10 und + bleiben ohne Auswahl verfügbar. Speichern Sie e
 
 ## Hinzufügen mit +
 
-**Geste:** Tippen Sie neben den Gruppen auf + und dann auf Einheiten oder Gruppennummern, um sie hinzuzufügen. Tippen Sie erneut auf +, um den Additionsmodus zu verlassen. Zurück bricht die Vorschau ab und löscht die Auswahl.
+Tippen Sie neben den Gruppen auf + und dann auf Einheiten oder Gruppennummern, um sie hinzuzufügen. Tippen Sie erneut auf +, um den Additionsmodus zu verlassen. Zurück bricht die Vorschau ab und löscht die Auswahl.
 
-**Ergebnis:** Während + aktiv ist, erteilen Taps auf leeren Boden keine Bewegungsbefehle.
+Während + aktiv ist, erteilen Taps auf leeren Boden keine Bewegungsbefehle.
 
-**Beispiel:** Zwei Soldaten zur Panzerauswahl hinzufügen.
+Wähle Gruppe 1, aktiviere **+** und tippe auf 2. Beide Gruppen bleiben ausgewählt. Schalte **+** vor einem Bodenbefehl aus.
 
 <a name="guide-1"></a>
 
@@ -209,25 +238,29 @@ Wähle mindestens einen Humvee aus. Zusätzlich sind nur Krankenwagen erlaubt. T
 
 ## Produktionsvorlagen
 
-**Geste:** Bis zu drei Vorlagen je Armee/Fabriktyp in Einstellungen speichern; Reihenfolge, Zahlen und Namen bearbeiten; in gewählter Fabrik antippen.
+Öffne Produktionsgruppen unter Steuerung oder drücke im Spiel 4-mal schnell Lauter. General und Gebäude oben wechseln. Menge mit +/− ändern, zum Wiederholen halten. Porträt für Details, Stift zum Umbenennen. Reihenfolge festlegen und speichern. Zum Produzieren tippen, zum Bearbeiten halten. Geld und Warteschlange begrenzen den Auftrag. Sind im Hochformat beide Zeilen voll, findest du Stopp oben im Bedienfeld des Bulldozers oder Arbeiters.
 
-**Ergebnis:** Legale Teilaufträge in gespeicherter Reihenfolge; keine Verteilung oder automatische Wiederholung.
+Legale Teilaufträge in gespeicherter Reihenfolge; keine Verteilung oder automatische Wiederholung.
 
 ## Tastatur und Maus
 
-**Geste:** Nach Anschluss in Einstellungen wählen; Leikeze Deutsch/QWERTZ unabhängig von Spielsprache; Y/Z nicht zweimal tauschen.
+Android-Einstellungen → Steuerung → Tastatur und Maus. Wähle General, Gebäude oder Einheit und dann die Aktion. Tippe auf A–Z oder drücke die Taste. Bestätige bei Bedarf den Tausch. Touch, Maus, Tastatur oder beides wählen. Mit beiden Geräten schaltet das Ausblenden der Android-Tasten zur PC-Leiste mit Mikrofon. Belege die seitlichen Maustasten 4 und 5 einzeln mit globalen Befehlen.
 
-**Ergebnis:** Geräteverlust löst gehaltene Eingaben und Vorschauen, kehrt zu gespeichertem Touch zurück, ohne Stop; kein automatischer Wechsel bei Wiederanschluss.
+Trennen löst gedrückte Tasten. Mit nur einem Gerät bleibt Touch aktiv. Im Spiel werden nur anfangs erlaubte Gerätetypen wieder aktiviert.
 
-**Beispiel:** Nach Mausverlust per Touch fortfahren und Geräte später manuell wählen.
+Mausrad zum Scrollen in Listen. Als Zuschauer mit rechts ziehen, um die Verfolgung zu lösen und die Kamera zu bewegen.
 
 ## Chat und Verbindungsabbrüche
 
-Im Mehrspieler die Sprechblase antippen, Alle oder Verbündete wählen, schreiben und senden. Schließen oder Zurück beendet die Eingabe. Der Verbindungsabbruchbildschirm hat eigenen Chat und Abstimmungstasten; Zurück schließt zunächst dessen Eingabe. Getrennte Spieler erhalten Nachrichten möglicherweise nicht. Gruppen und Diagnosezähler bleiben dort verborgen. Messwerte beweisen keine Schuld am Abbruch.
+Zum Onlinespielen musst du dein Profil mit einem Google-Konto verknüpfen. Wähle auf Aufforderung einen Namen für die anderen Spieler (maximal 20 Zeichen). Im Mehrspieler die Sprechblase antippen, Alle oder Verbündete wählen, schreiben und senden. Schließen oder Zurück beendet die Eingabe. Der Verbindungsabbruchbildschirm hat eigenen Chat und Abstimmungstasten; Zurück schließt zunächst dessen Eingabe. Getrennte Spieler erhalten Nachrichten möglicherweise nicht. Gruppen und Diagnosezähler bleiben dort verborgen. Messwerte beweisen keine Schuld am Abbruch.
+
+Im Querformat steht der Chat unter der Spielerliste neben der Raumtabelle. Bei geringer Höhe erscheinen zwei Gruppen von Zeilen nebeneinander. Im Hochformat wechselst du zwischen Tabs. Tippe auf den Titel, um einen Bereich zu vergrößern. Mit Zurück kehrst du zur Übersicht zurück. Ziehe die Trennlinie zum Anpassen oder tippe zweimal darauf zum Zurücksetzen. Scrolle oder suche nach Raum, Karte oder Spieler. Sortiere oder filtere die Treffer. Beim Kürzen haben Angaben wie 3v3 und FFA Vorrang.
+
+[Online](../ONLINE.md) · [Maps](../MAPS.md) · [Ranked](../RANKED.md) · [Observer](../SPECTATOR.md)
 
 ## Telefontasten und Menüs
 
-Während einer Partie im Vordergrund Lauter dreimal innerhalb von 1,2 Sekunden drücken und loslassen, um die Verbindungsqualität zu öffnen. Jede Betätigung höchstens 500 ms; Gedrückthalten zählt nicht. Die Lautstärkeänderung bleibt aktiv. Zurück schließt dieses Fenster zuerst. Menülisten senkrecht ziehen scrollt ohne Zeilenauswahl; Antippen wählt eine Zeile. Handbücher lassen sich senkrecht scrollen.
+Während einer Partie im Vordergrund Lauter dreimal innerhalb von 1,6 Sekunden drücken und loslassen, um die Verbindungsqualität zu öffnen. Jede Betätigung höchstens 500 ms; Gedrückthalten zählt nicht. Die Lautstärkeänderung bleibt aktiv. Zurück schließt dieses Fenster zuerst. Menülisten senkrecht ziehen scrollt ohne Zeilenauswahl; Antippen wählt eine Zeile. Handbücher lassen sich senkrecht scrollen. Tab öffnet und schließt die Spielerliste. F10 oder dreimal Lauter in 1,6 s öffnet Ping und Details. Vier schnelle Tastendrücke öffnen die Produktionsgruppen. Ein Strich bedeutet keine Messung. Fremde FPS hängen vom Server ab.
 
 ## Fähigkeiten des Generals
 
@@ -236,7 +269,7 @@ Tippen Sie auf die Sternschaltfläche, um die Fähigkeiten Ihres Militärkommand
 ## Karte hinzufügen
 
 1. Speichere die .map- oder .zip-Datei auf dem Handy. Lass Bilder und Begleitdateien gemeinsam im ZIP.
-2. Öffne im Spiel die Android-Einstellungen und tippe auf Karte hinzufügen.
+2. Android-Einstellungen / Werkzeuge / Karte hinzufügen
 3. Halte unter Downloads eine Datei gedrückt, um mehrere Karten zu wählen, oder wähle ein ZIP. Lege jede Karte mit ihren Dateien in einen eigenen ZIP-Unterordner.
 4. Sobald der Kartenname erscheint, starte das Spiel neu. Wähle Gefecht und dann deine Karte.
 

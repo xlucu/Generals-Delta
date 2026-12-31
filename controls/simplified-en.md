@@ -1,17 +1,30 @@
 # Touch guide - Simplified
 
-[All languages](README.md) · [Advanced](advanced-en.md) · Generals Δ 1.1.0
+[All languages](README.md) · [Advanced](advanced-en.md) · Generals Δ 1.2.0
 
 > [!IMPORTANT]
 > We strongly recommend reading this guide before your first match. Practice moving the camera, selecting units and opening the command ring in a skirmish.
 
-[Camera](#guide-1) · [Selection](#guide-4) · [Halo and cancellation](#guide-9) · [Control groups](#guide-12) · [Driving a Humvee](#drive)
+[Camera](#guide-1) · [Selection](#guide-4) · [Halo and cancellation](#guide-9) · [Control groups](#guide-12) · [Driving a Humvee](#drive) · [Button layout](#layout)
 
 ## Before starting
 
 Open Settings > Controls > Guide: Simplified or Advanced. Choose the guide language, then Read offline or Save PDF locally. These manuals describe the fixed presets; Applied controls describes the active configuration and selected object's commands. Guide language does not change voices.
 
 <a name="guide-1"></a>
+
+<a name="layout"></a>
+
+## Button layout
+
+**Android settings → Controls → Button layout**
+
+Drag a button to move it. Spread or pinch two fingers to resize it. Separate the numbers to position each one independently, then save. Reset one button or restore the whole layout for the current orientation.
+
+- **Size** · 50–200%
+- **Opacity** · 0–100%
+- **Separate numbers** ↔ **Group numbers**
+- **Reset button** · **Reset all** · **Save**
 
 ## Camera
 
@@ -119,6 +132,22 @@ Only commands supported by the selected units appear in the halo. A dozer has no
 
 The group numbers 1–10 and + remain available without a selection. Save a tank factory to a number to recall it and train units quickly. Displayed 10 represents the original group 0.
 
+### Control groups · 1–10
+
+**Android settings → Controls → Control groups 1–10**
+
+Tap a number to choose a role. First free links this number to one unnumbered unit or building. All matching keeps selecting every unit of the chosen type.
+
+**Choose units and buildings**
+
+Choose an army, a general and a number. For each type, choose 1–99 or **∞** to include every matching unit or building. With a fixed count, the replacement option fills open places from available units when you recall the group. It does not train new units.
+
+- **− / +** · 1–99
+- **∞** · All matching
+- **↻** · Replace losses on recall
+
+Hold a number with a selection to assign it for this match, or with nothing selected to release it. Changes to a used number take effect when it is released or loses all assigned units.
+
 ## Combat units and aircraft
 
 **Gesture:** Tap the Army button once for units on screen, or twice within 350 ms for the whole map. Use the Aircraft button the same way. Both buttons work without an existing selection.
@@ -129,11 +158,11 @@ The group numbers 1–10 and + remain available without a selection. Save a tank
 
 ## Addition mode
 
-**Gesture:** Tap + beside the groups, then tap units or group numbers to add them. Tap + again to leave addition mode. Back cancels previews and clears the selection.
+Tap + beside the groups, then tap units or group numbers to add them. Tap + again to leave addition mode. Back cancels previews and clears the selection.
 
-**Result:** While + is active, empty-ground taps do not issue movement orders.
+While + is active, empty-ground taps do not issue movement orders.
 
-**Example:** Add two soldiers to a selected tank, then switch + off.
+Select group 1, tap **+**, then tap 2. Units from both groups stay selected. Switch **+** off before issuing a ground order.
 
 ## Production and rally point
 
@@ -203,9 +232,9 @@ Select at least one Humvee. You can include ambulances, but no other unit types.
 
 ## Production presets
 
-**Gesture:** Save up to three presets per army and factory type in settings; edit type order, counts and name. Tap a saved preset in the selected factory.
+Open Production groups under Controls or quickly tap Volume Up 4 times in battle. Change general or building at the top. Set counts with +/− (hold to repeat). Tap a portrait for details, the pencil to rename, then Order and Save. Tap a group to produce or hold to edit. Funds and queue space limit orders. In portrait, look for Stop in the dozer or worker panel header when both rows are full.
 
-**Result:** Legal requests may be accepted partially, in saved order; there is no redistribution or automatic retry.
+Legal requests may be accepted partially, in saved order; there is no redistribution or automatic retry.
 
 ## Custom controls
 
@@ -215,19 +244,23 @@ Select at least one Humvee. You can include ambulances, but no other unit types.
 
 ## Keyboard and mouse
 
-**Gesture:** Select them in control settings after connecting. German Leikeze QWERTZ is independent of game language. Use the applied hotkey table; do not swap Y and Z twice.
+Android settings → Controls → Keyboard and mouse. Choose a general, building or unit, then a command. Tap a letter A–Z or press the key. Confirm a swap if prompted. Choose Touch, mouse, keyboard or both in Input method. With both, hide Android buttons for the desktop bar and keep the microphone. For a global command, pick either mouse side button 4 or 5. Each has its own binding.
 
-**Result:** Device loss releases held inputs and uncommitted drags, returning to saved touch controls without sending Stop. Reconnection does not select hardware automatically.
+An unplugged device releases its keys. Touch stays available with a single device. Only devices allowed at the start can return automatically during play.
 
-**Example:** After mouse disconnection, continue by touch and manually reselect hardware when it returns.
+Scroll an open list with the wheel. As an observer, drag with the right button to leave follow mode and pan.
 
 ## Chat and disconnections
 
-In multiplayer, tap the speech bubble, choose Everyone or Allies, type and Send. Close or Back dismisses input. The disconnect screen has its own chat and player vote buttons; Back closes its chat input first. A disconnected peer may not receive a message. Groups and diagnostic counters are hidden over that screen. Connection readings do not prove who caused a failure.
+Online play requires a linked Google account. When prompted, choose a name other players will see (up to 20 characters). In multiplayer, tap the speech bubble, choose Everyone or Allies, type and Send. Close or Back dismisses input. The disconnect screen has its own chat and player vote buttons; Back closes its chat input first. A disconnected peer may not receive a message. Groups and diagnostic counters are hidden over that screen. Connection readings do not prove who caused a failure.
+
+In landscape, chat sits below the player list beside the room table. Short landscape screens show two sets of rows side by side. In portrait, switch tabs. Tap a heading to expand a panel and Back to return. Drag a divider to resize or double-tap to reset. Scroll, search by room, map or player, then sort or filter. Shortened names give tags like 3v3 and FFA priority.
+
+[Online](../ONLINE.md) · [Maps](../MAPS.md) · [Ranked](../RANKED.md) · [Observer](../SPECTATOR.md)
 
 ## Phone buttons and menus
 
-During a match with the game focused, press and release Volume Up three times within 1.2 seconds to open connection quality. Each press must be short (at most 500 ms); holding/repeating is not a shortcut. Normal volume adjustment still works. Back closes this panel first. Drag menu lists vertically to scroll; a drag does not select a row. Tap a row to select it. Read long guides by scrolling vertically.
+During a match with the game focused, press and release Volume Up three times within 1.6 seconds to open connection quality. Each press must be short (at most 500 ms); holding/repeating is not a shortcut. Normal volume adjustment still works. Back closes this panel first. Drag menu lists vertically to scroll; a drag does not select a row. Tap a row to select it. Read long guides by scrolling vertically. Tab opens and closes player information. Press F10 or tap Volume Up three times within 1.6 s for ping and details. Four quick taps open production groups. A dash means no reading. Remote FPS depends on server support.
 
 ## General promotions
 
@@ -236,7 +269,7 @@ Tap the star to open the promotion panel. Spend available points by tapping an e
 ## Add a map
 
 1. Save the .map or .zip file on your phone. If the map has images or other files, keep them together in the ZIP.
-2. Open Android settings in the game and tap Add a map.
+2. Android settings / Tools / Add a map
 3. In Downloads, hold a file to select multiple maps, or choose a map pack ZIP. Keep each map and its files in its own folder inside the ZIP.
 4. When the map name appears, close and reopen the game. Choose Skirmish and select your map.
 

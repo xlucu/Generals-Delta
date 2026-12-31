@@ -1,15 +1,28 @@
 # Guide tactile - Avancé
 
-[Toutes les langues](README.md) · [Simplifié](simplified-fr.md) · Generals Δ 1.1.0
+[Toutes les langues](README.md) · [Simplifié](simplified-fr.md) · Generals Δ 1.2.0
 
 > [!IMPORTANT]
 > Nous vous recommandons vivement de lire ce guide avant votre première partie. En mode Escarmouche, entraînez-vous à déplacer la caméra, à sélectionner des unités et à ouvrir le menu radial.
 
-[Caméra](#guide-1) · [Sélection](#guide-4) · [Halo et annulation](#guide-9) · [Groupes](#guide-12) · [Conduire un Humvee](#drive)
+[Caméra](#guide-1) · [Sélection](#guide-4) · [Halo et annulation](#guide-9) · [Groupes](#guide-12) · [Conduire un Humvee](#drive) · [Disposition des boutons](#layout)
 
 ## Avant de commencer
 
 Ouvrez Paramètres > Commandes > Guide : Simplifié ou Avancé. Choisissez la langue, puis la lecture hors ligne ou l'enregistrement PDF. Ces manuels décrivent les préréglages ; les commandes appliquées indiquent la configuration active et les ordres de l'objet sélectionné. La langue du guide ne change pas les voix.
+
+<a name="layout"></a>
+
+## Disposition des boutons
+
+**Paramètres Android → Commandes → Disposition des boutons**
+
+Faites glisser un bouton pour le déplacer et utilisez deux doigts pour le redimensionner. Séparez les chiffres pour les placer un par un, puis enregistrez. Vous pouvez réinitialiser un bouton ou toute la disposition pour l’orientation actuelle.
+
+- **Taille** · 50–200%
+- **Opacité** · 0–100%
+- **Séparer les chiffres** ↔ **Grouper les chiffres**
+- **Réinitialiser le bouton** · **Tout réinitialiser** · **Enregistrer**
 
 ## Commandes personnalisées
 
@@ -61,6 +74,22 @@ Seules les commandes prises en charge par les unités sélectionnées apparaisse
 
 Les numéros de groupe 1 à 10 et + restent disponibles sans sélection. Enregistrez une usine de chars sous un numéro pour la rappeler et former rapidement des unités. Le 10 affiché représente le groupe d’origine 0.
 
+### Groupes de contrôle · 1–10
+
+**Paramètres Android → Commandes → Groupes de contrôle 1–10**
+
+Touchez un numéro pour choisir son rôle. Le premier libre associe le numéro à une unité ou un bâtiment sans numéro. Tous du type sélectionne toutes les unités de ce type à chaque fois.
+
+**Choisir les unités et bâtiments**
+
+Choisissez une armée, un général et un numéro. Pour chaque type, indiquez de 1 à 99 ou choisissez **∞** pour tout sélectionner. Avec un nombre fixe, le remplacement complète le groupe au rappel avec les unités disponibles, sans en produire.
+
+- **− / +** · 1–99
+- **∞** · Tous du type
+- **↻** · Remplacer les pertes au rappel
+
+En jeu, maintenez le numéro avec une sélection pour l’affecter ou sans sélection pour le libérer. Le nouveau rôle s’applique quand le numéro est libre ou que tout le groupe est perdu.
+
 ## Forces et avions
 
 **Geste:** Appuyez une fois sur le bouton Armée pour les unités à l'écran, ou deux fois en 350 ms pour toute la carte. Utilisez le bouton Avion de la même manière. Les deux boutons fonctionnent sans sélection existante.
@@ -71,11 +100,11 @@ Les numéros de groupe 1 à 10 et + restent disponibles sans sélection. Enregis
 
 ## Mode +
 
-**Geste:** Appuyez sur + à côté des groupes, puis appuyez sur les unités ou les numéros de groupe pour les ajouter. Appuyez à nouveau sur + pour quitter le mode ajout. Retour annule les aperçus et efface la sélection.
+Appuyez sur + à côté des groupes, puis appuyez sur les unités ou les numéros de groupe pour les ajouter. Appuyez à nouveau sur + pour quitter le mode ajout. Retour annule les aperçus et efface la sélection.
 
-**Résultat:** Tant que + est actif, les frappes sur un terrain vide n'émettent pas d'ordres de mouvement.
+Tant que + est actif, les frappes sur un terrain vide n'émettent pas d'ordres de mouvement.
 
-**Exemple:** Ajoutez deux soldats à un char.
+Sélectionnez le groupe 1, activez **+**, puis touchez 2. Les deux groupes restent sélectionnés. Désactivez **+** avant de donner un ordre au sol.
 
 <a name="guide-1"></a>
 
@@ -209,25 +238,29 @@ Sélectionnez au moins un Humvee. Vous pouvez ajouter des ambulances, mais aucun
 
 ## Préréglages de production
 
-**Geste:** Enregistrez trois préréglages au plus par armée/type d'usine; modifiez ordre, nombres et nom; touchez-en un dans l'usine sélectionnée.
+Ouvrez les groupes de production dans Commandes ou appuyez vite 4 fois sur Volume + en partie. Changez de général ou de bâtiment en haut. Réglez les quantités avec +/− (maintenez pour répéter). Portrait pour les détails, crayon pour renommer. Réordonnez et enregistrez. Touchez pour produire ou maintenez pour modifier. Fonds et file limitent la commande. En mode portrait, si les deux rangées sont pleines, cherchez Arrêter dans l’en-tête du panneau du bulldozer ou de l’ouvrier.
 
-**Résultat:** Acceptation partielle légale dans l'ordre enregistré; ni redistribution ni réessai automatique.
+Acceptation partielle légale dans l'ordre enregistré; ni redistribution ni réessai automatique.
 
 ## Clavier et souris
 
-**Geste:** Choisissez-les après connexion; Leikeze allemand/QWERTZ est indépendant de la langue; ne permutez pas Y/Z deux fois.
+Paramètres Android → Commandes → Clavier et souris. Choisissez le général, le bâtiment ou l’unité, puis l’action. Touchez une lettre A–Z ou appuyez sur la touche. Confirmez l’échange si besoin. Choisissez tactile, souris, clavier ou les deux. Avec les deux, masquez les boutons Android pour la barre PC avec micro. Pour une commande globale, choisissez le bouton latéral 4 ou 5 de la souris. Chacun se règle séparément.
 
-**Résultat:** Une déconnexion libère les entrées et aperçus, revient au tactile enregistré sans Stop; la reconnexion ne les sélectionne pas seule.
+Un débranchement relâche les touches. Le tactile reste disponible avec un seul appareil. Seuls les types autorisés au départ sont réactivés en jeu.
 
-**Exemple:** Continuez au tactile après perte de souris, puis choisissez les appareils manuellement.
+La molette fait défiler la liste ouverte. En spectateur, glissez avec le bouton droit pour quitter le suivi et déplacer la caméra.
 
 ## Chat et déconnexions
 
-En multijoueur, touchez la bulle, choisissez Tous ou Alliés, écrivez puis envoyez. Fermer ou Retour ferme la saisie. L'écran de déconnexion possède son propre chat et ses boutons de vote ; Retour ferme d'abord sa saisie. Un joueur déconnecté peut ne pas recevoir le message. Groupes et compteurs de diagnostic sont masqués sur cet écran. Les mesures réseau ne prouvent pas la responsabilité d'un joueur.
+Pour jouer en ligne, vous devez associer votre profil à un compte Google. À l’invite, choisissez un nom visible par les autres joueurs (20 caractères maximum). En multijoueur, touchez la bulle, choisissez Tous ou Alliés, écrivez puis envoyez. Fermer ou Retour ferme la saisie. L'écran de déconnexion possède son propre chat et ses boutons de vote ; Retour ferme d'abord sa saisie. Un joueur déconnecté peut ne pas recevoir le message. Groupes et compteurs de diagnostic sont masqués sur cet écran. Les mesures réseau ne prouvent pas la responsabilité d'un joueur.
+
+En paysage, le chat se trouve sous la liste des joueurs, à côté du tableau des salons. Si la hauteur est réduite, les lignes se répartissent en deux groupes côte à côte. En portrait, changez d’onglet. Touchez un titre pour agrandir le panneau et utilisez Retour pour revenir. Faites glisser la séparation pour redimensionner le panneau ou touchez-la deux fois pour rétablir sa taille. Faites défiler ou cherchez un salon, une carte ou un joueur, puis triez ou filtrez. Les noms abrégés privilégient les mentions comme 3v3 et FFA.
+
+[Online](../ONLINE.md) · [Maps](../MAPS.md) · [Ranked](../RANKED.md) · [Observer](../SPECTATOR.md)
 
 ## Boutons du téléphone et menus
 
-Pendant une partie au premier plan, pressez et relâchez Volume + trois fois en 1,2 seconde pour ouvrir la qualité de connexion. Chaque pression dure au maximum 500 ms ; un maintien ne convient pas. Le volume continue de fonctionner normalement. Retour ferme d'abord ce panneau. Glissez verticalement dans les listes pour défiler sans sélectionner ; touchez une ligne pour la choisir. Les guides défilent verticalement.
+Pendant une partie au premier plan, pressez et relâchez Volume + trois fois en 1,6 seconde pour ouvrir la qualité de connexion. Chaque pression dure au maximum 500 ms ; un maintien ne convient pas. Le volume continue de fonctionner normalement. Retour ferme d'abord ce panneau. Glissez verticalement dans les listes pour défiler sans sélectionner ; touchez une ligne pour la choisir. Les guides défilent verticalement. Tab ouvre et ferme la liste des joueurs. Appuyez sur F10 ou trois fois sur Volume + en 1,6 s pour le ping et les détails. Quatre pressions rapides ouvrent les groupes de production. Un tiret indique une mesure absente. Les FPS des autres dépendent du serveur.
 
 ## Pouvoirs du général
 
@@ -236,7 +269,7 @@ Appuyez sur le bouton étoile pour ouvrir les compétences de votre commandant m
 ## Ajouter une carte
 
 1. Enregistrez le fichier .map ou .zip sur le téléphone. Gardez les images et les autres fichiers de la carte dans le ZIP.
-2. Dans le jeu, ouvrez les paramètres Android et touchez Ajouter une carte.
+2. Paramètres Android / Outils / Ajouter une carte
 3. Dans Téléchargements, maintenez un fichier pour sélectionner plusieurs cartes ou choisissez un ZIP. Placez chaque carte et ses fichiers dans son propre dossier du ZIP.
 4. Quand le nom apparaît, fermez puis rouvrez le jeu. Choisissez Escarmouche puis votre carte.
 

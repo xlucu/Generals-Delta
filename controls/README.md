@@ -1,9 +1,23 @@
-# Generals Δ · Touch controls
+# Generals Δ 1.2.0 · Touch controls
 
 > [!IMPORTANT]
 > **We strongly recommend reading the guide before your first match.** Choose your language below and practice in a skirmish before joining an online room.
 
 **Simplified** starts with the camera and unit selection. **Advanced** starts with custom controls, the command ring and routes. Both cover the same actions. If you have changed a gesture, check **Android settings → Controls → Applied controls** in the game.
+
+## Try this in a skirmish
+
+1. Open **Android settings → Controls → Button layout**. Move a button, pinch to resize it and adjust opacity. **Separate numbers** lets you move each group button independently. Save or reset the current orientation.
+2. Select a few units and hold 1 still for **250 ms** at the default speed. Save another group on 2. Tap 1, turn on **+**, tap 2, then turn **+** off. Both groups should be selected.
+3. For automatic groups, open **Control groups 1–10**, choose a general and a number, then choose units and buildings. Use **∞** to include all matching units or buildings. A fixed count can be replenished on recall from available units.
+4. Mouse and keyboard can be used separately or together. With both, you can hide the Android controls and keep the microphone. Only devices permitted at match start can automatically return during play.
+
+### جرّب في مناوشة
+
+1. من **إعدادات أندرويد ← التحكم ← تعديل أماكن الأزرار** اسحب زرًا وغيّر حجمه بإصبعين واضبط الشفافية. اختر **فصل الأرقام** لترتيبها بشكل مستقل. يمكنك الحفظ أو إعادة ضبط اتجاه الشاشة الحالي.
+2. حدّد وحدات وثبّت إصبعك على 1 مدة **250 مللي ثانية** بالسرعة الافتراضية. احفظ مجموعة ثانية على 2. اضغط 1، ثم فعّل **+** واضغط 2، ثم أطفئ **+**. تبقى المجموعتان محدّدتين معًا.
+3. للتوزيع التلقائي افتح **مجموعات التحكم 1–10** واختر الجنرال والرقم ثم الوحدات والمباني. اختر **∞** لكل ما يطابق النوع، أو عيّن عددًا ثابتًا مع إمكانية تعويض الخسائر من الوحدات المتاحة عند الاستدعاء.
+4. تعمل الفأرة ولوحة المفاتيح منفردتين أو معًا. عند استخدامهما معًا يمكنك إخفاء أزرار أندرويد مع بقاء الميكروفون. تعود تلقائيًا أثناء المباراة أنواع الأجهزة المسموح بها عند البداية فقط.
 
 ## Choose your language
 
@@ -35,6 +49,6 @@
 
 In the game, go to **Android settings → Controls**, open **Guide: Simplified** or **Guide: Advanced**, choose your language and tap **Read offline** or **Save PDF locally**.
 
-These web guides cover Generals Δ 1.1.0. The bundled 2.3.0 manuals still list 500 ms for saving a group. In 1.1.0, that is the slow setting. The default is 250 ms.
+These guides cover Generals Δ 1.2.0. If you have customized the hold time, check **Applied controls** for the setting on this phone.
 
-[Installation](../README.md#start-playing) · [Multiplayer and voice](../ONLINE.md) · [Report a problem](https://github.com/xlucu/Generals-Delta/issues/new/choose)
+[Installation](../README.md) · [Multiplayer and voice](../ONLINE.md) · [Report a problem](https://github.com/xlucu/Generals-Delta/issues/new/choose)

@@ -1,15 +1,28 @@
 # Dokunmatik kılavuz - Gelişmiş
 
-[Tüm diller](README.md) · [Basit](simplified-tr.md) · Generals Δ 1.1.0
+[Tüm diller](README.md) · [Basit](simplified-tr.md) · Generals Δ 1.2.0
 
 > [!IMPORTANT]
 > İlk maçınızdan önce bu kılavuzu okumanızı önemle tavsiye ederiz. Bir çatışmada kamerayı hareket ettirmeyi, birlik seçmeyi ve komut çemberini açmayı deneyin.
 
-[Kamera](#guide-1) · [Seçim](#guide-4) · [Halka ve iptal](#guide-9) · [Gruplar](#guide-12) · [Humvee sürme](#drive)
+[Kamera](#guide-1) · [Seçim](#guide-4) · [Halka ve iptal](#guide-9) · [Gruplar](#guide-12) · [Humvee sürme](#drive) · [Düğme düzeni](#layout)
 
 ## Başlamadan önce
 
 Ayarlar > Kontroller > Kılavuz: Basit veya Gelişmiş yolunu açın. Dili seçip çevrimdışı okuyun veya PDF kaydedin. Kılavuzlar sabit profilleri anlatır; Uygulanan kontroller etkin atamaları ve seçili nesnenin komutlarını gösterir. Kılavuz dili seslendirmeyi değiştirmez.
+
+<a name="layout"></a>
+
+## Düğme düzeni
+
+**Android ayarları → Kontroller → Düğme düzeni**
+
+Düğmeyi sürükleyerek taşı ve iki parmakla boyutunu değiştir. Numaraları ayrı ayrı yerleştirmek için ayır ve kaydet. Tek bir düğmeyi veya geçerli ekran yönündeki tüm düzeni sıfırlayabilirsin.
+
+- **Boyut** · 50–200%
+- **Opaklık** · 0–100%
+- **Sayıları ayır** ↔ **Sayıları grupla**
+- **Düğmeyi sıfırla** · **Tümünü sıfırla** · **Kaydet**
 
 ## Özel kontroller
 
@@ -61,6 +74,22 @@ Halo'da yalnızca seçilen birimler tarafından desteklenen komutlar görünür.
 
 1-10 ve + grup numaraları seçim yapılmadan kullanılabilir durumda kalır. Bir tank fabrikasını geri çağırmak ve birimleri hızlıca eğitmek için bir numaraya kaydedin. Görüntülenen 10, orijinal grup 0'ı temsil eder.
 
+### Kontrol grupları · 1–10
+
+**Android ayarları → Kontroller → Kontrol grupları 1–10**
+
+Rolünü seçmek için bir sayıya dokun. İlk seçenek, numarayı numarasız bir birime veya binaya bağlar. İkincisi her defasında aynı türdeki tüm birimleri seçer.
+
+**Birim ve bina seç**
+
+Orduyu, generali ve numarayı seç. Her tür için 1–99 arasında bir sayı veya tüm eşleşmeler için **∞** seç. Sayı sabitse kayıpları tamamlama seçeneği, grubu çağırdığında mevcut birimleri kullanır. Yeni birim üretmez.
+
+- **− / +** · 1–99
+- **∞** · Tüm eşleşenler
+- **↻** · Çağırırken eksikleri tamamla
+
+Bu savaşta seçimi atamak için sayıyı basılı tut. Serbest bırakmak için seçim yapmadan basılı tut. Yeni rol, sayı serbest kaldığında veya tüm grup kaybedildiğinde etkinleşir.
+
 ## Savaş birimleri ve uçaklar
 
 **Jest:** Ordu düğmesine ekrandaki birimler için bir kez veya haritanın tamamı için 350 ms içinde iki kez dokunun. Uçak düğmesini aynı şekilde kullanın. Her iki düğme de mevcut bir seçim olmadan çalışır.
@@ -71,11 +100,11 @@ Halo'da yalnızca seçilen birimler tarafından desteklenen komutlar görünür.
 
 ## + modu
 
-**Jest:** Grupların yanındaki + simgesine dokunun, ardından bunları eklemek için birimlere veya grup numaralarına dokunun. Ekleme modundan çıkmak için +'ya tekrar dokunun. Geri, önizlemeleri iptal eder ve seçimi temizler.
+Grupların yanındaki + simgesine dokunun, ardından bunları eklemek için birimlere veya grup numaralarına dokunun. Ekleme modundan çıkmak için +'ya tekrar dokunun. Geri, önizlemeleri iptal eder ve seçimi temizler.
 
-**Sonuç:** + aktifken boş zemin muslukları hareket emri vermez.
++ aktifken boş zemin muslukları hareket emri vermez.
 
-**Örnek:** Tanka iki asker ekleyin.
+1. grubu seç, **+** düğmesini aç ve 2’ye dokun. İki grup da seçili kalır. Haritada araziye emir vermeden önce **+** düğmesini kapat.
 
 <a name="guide-1"></a>
 
@@ -209,25 +238,29 @@ En az bir Humvee seçin. Seçime yalnızca ambulans ekleyebilirsiniz. Sürüş d
 
 ## Üretim paketleri
 
-**Jest:** Ordu/fabrika türü başına en çok üç paket kaydedin; sıra, sayı ve adı düzenleyip seçili fabrikada dokunun.
+Kontrollerden üretim gruplarını açın veya maçta ses açma tuşuna hızlıca 4 kez basın. Üstten general ve binayı değiştirin. Sayıyı +/− ile ayarlayın, tekrarlamak için basılı tutun. Ayrıntılar için portreye, ad için kaleme dokunun. Sıralayıp kaydedin. Üretmek için dokunun, düzenlemek için basılı tutun. Para ve kuyruk siparişi sınırlar. Dikey görünümde iki sıra da doluysa Durdur komutunu dozer veya işçi panelinin başlığında bulabilirsin.
 
-**Sonuç:** Kayıtlı sırada yasal kısmi kabul; dağıtım veya otomatik deneme yok.
+Kayıtlı sırada yasal kısmi kabul; dağıtım veya otomatik deneme yok.
 
 ## Klavye ve fare
 
-**Jest:** Bağladıktan sonra seçin; Almanca Leikeze/QWERTZ dilden bağımsızdır; Y/Z'yi iki kez değiştirmeyin.
+Android ayarları → Kontroller → Klavye ve fare. Generali, binayı veya birimi, ardından komutu seçin. A–Z harflerinden birine dokunun veya tuşa basın. Gerekirse takası onaylayın. Dokunmatik, fare, klavye veya ikisini seçin. İkisi bağlıyken mikrofonlu PC paneli için Android düğmelerini gizleyin. Farenin 4 ve 5 numaralı yan tuşlarına ayrı ayrı genel komut atayabilirsin.
 
-**Sonuç:** Cihaz kaybı basılı girişleri/önizlemeleri bırakır, Stop vermeden kayıtlı dokunmatiğe döner; yeniden bağlamak otomatik seçmez.
+Bağlantı kesilince tuşlar bırakılır. Tek aygıtla dokunmatik çalışır. Yalnız başlangıçta izin verilen türler yeniden etkinleşir.
 
-**Örnek:** Fare kaybında dokunmatik devam edip cihazı elle seçin.
+Tekerlek listeyi kaydırır. İzlerken takibi bırakıp kamerayı taşımak için sağ tuşla sürükleyin.
 
 ## Sohbet ve bağlantı kopmaları
 
-Çok oyunculuda balona dokunun, Herkes veya Müttefikler seçin, yazıp gönderin. Kapat veya Geri girişi kapatır. Kopma ekranının kendi sohbeti ve oylama düğmeleri vardır; Geri önce onun girişini kapatır. Bağlantısı kopan oyuncu mesajı alamayabilir. Gruplar ve tanılama sayaçları bu ekranda gizlenir. Ölçümler arızanın sorumlusunu kanıtlamaz.
+Çevrimiçi oynamak için profilinizi bir Google hesabına bağlamanız gerekir. İstendiğinde diğer oyuncuların göreceği bir ad seçin (en fazla 20 karakter). Çok oyunculuda balona dokunun, Herkes veya Müttefikler seçin, yazıp gönderin. Kapat veya Geri girişi kapatır. Kopma ekranının kendi sohbeti ve oylama düğmeleri vardır; Geri önce onun girişini kapatır. Bağlantısı kopan oyuncu mesajı alamayabilir. Gruplar ve tanılama sayaçları bu ekranda gizlenir. Ölçümler arızanın sorumlusunu kanıtlamaz.
+
+Yatay ekranda oyuncu listesi oda tablosunun yanında, sohbet ise listenin altındadır. Ekran yüksekliği azsa satırlar yan yana iki gruba ayrılır. Dikey ekranda sekmeler arasında geçiş yap. Paneli büyütmek için başlığa, dönmek için Geri’ye dokun. Boyutu ayarlamak için ayırıcıyı sürükle, sıfırlamak için iki kez dokun. Listeyi kaydır veya oda, harita ya da oyuncu ara. Sonuçları sırala veya filtrele. Adlar kısaltılırken 3v3 ve FFA gibi etiketlere öncelik verilir.
+
+[Online](../ONLINE.md) · [Maps](../MAPS.md) · [Ranked](../RANKED.md) · [Observer](../SPECTATOR.md)
 
 ## Telefon düğmeleri ve menüler
 
-Maç sırasında oyun öndeyken bağlantı kalitesini açmak için Ses Aç düğmesine 1,2 saniye içinde üç kez basıp bırakın. Her basış en fazla 500 ms olmalı; basılı tutmak sayılmaz. Normal ses ayarı devam eder. Geri önce bu paneli kapatır. Listeleri dikey sürüklemek seçim yapmadan kaydırır; satıra dokunmak seçer. Kılavuzlar dikey kaydırılır.
+Maç sırasında oyun öndeyken bağlantı kalitesini açmak için Ses Aç düğmesine 1,6 saniye içinde üç kez basıp bırakın. Her basış en fazla 500 ms olmalı; basılı tutmak sayılmaz. Normal ses ayarı devam eder. Geri önce bu paneli kapatır. Listeleri dikey sürüklemek seçim yapmadan kaydırır; satıra dokunmak seçer. Kılavuzlar dikey kaydırılır. Tab oyuncu listesini açıp kapatır. Ping ve ayrıntılar için F10’a veya 1,6 saniye içinde üç kez ses açma tuşuna basın. Dört hızlı basış üretim gruplarını açar. Çizgi ölçüm olmadığını gösterir. Diğer FPS değerleri sunucu desteği gerektirir.
 
 ## General yetenekleri
 
@@ -236,7 +269,7 @@ Askeri komutanınızın becerilerini açmak için yıldız düğmesine dokunun. 
 ## Harita ekle
 
 1. .map veya .zip dosyasını telefona kaydedin. Görselleri ve diğer harita dosyalarını ZIP içinde bir arada tutun.
-2. Oyunda Android ayarlarını açıp Harita ekle seçeneğine dokunun.
+2. Android ayarları / Araçlar / Harita ekle
 3. İndirilenlerde bir dosyaya basılı tutup birden fazla harita seçin veya bir ZIP seçin. Her haritayı dosyalarıyla birlikte ZIP içinde ayrı bir klasöre koyun.
 4. Adı görünce oyunu kapatıp yeniden açın. Çatışma modunda haritanızı seçin.
 

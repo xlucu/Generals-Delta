@@ -1,96 +1,75 @@
 <p align="center">
-  <img src="brand/banner.svg" width="100%" alt="Generals Δ for Android — Take command. Anywhere.">
+  <img src="brand/command-update.png" width="100%" alt="Generals Δ 1.2.0 for Android · The Command Update">
 </p>
 
 <p align="center">
-  <strong>Generals Δ</strong> brings <em>Zero Hour</em> to Android with touch controls, ranked 1v1 and team voice.<br>
-  Free community project by <a href="https://github.com/xlucu">Xlucu</a>
+  <strong>Play Zero Hour on Android.</strong> Host a room for 2–8 players, find a ranked opponent or watch a team battle.<br>
+  Free, independent Android project by <a href="https://github.com/xlucu">Xlucu</a> · <a href="README-AR.md"><strong>العربية</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/xlucu/Generals-Delta/releases/latest/download/HQ-General.apk"><img src="brand/download.svg" width="268" alt="Download the signed Android APK for Generals Δ 1.1.0"></a>
-</p>
-
-<p align="center">
-  <a href="RELEASE-NOTES.md"><strong>What’s new</strong></a> ·
-  <a href="ONLINE.md"><strong>Online guide</strong></a> ·
-  <a href="https://github.com/xlucu/Generals-Delta/releases/latest/download/HQ-General-source.zip">Source</a> ·
-  <a href="https://github.com/xlucu/Generals-Delta/releases/latest/download/SHA256SUMS.txt">SHA-256</a>
+  <a href="https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General.apk"><img src="brand/download.svg" width="276" alt="Download the signed Generals Δ 1.2.0 APK for Android"></a><br>
+  <a href="https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/command-preview.mp4">Watch the 22-second preview</a> ·
+  <a href="RELEASE-NOTES.md">Release notes</a> ·
+  <a href="https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/SHA256SUMS.txt">Verify files</a>
 </p>
 
 > [!IMPORTANT]
-> **We strongly recommend reading the [touch controls guide](controls/README.md) before your first match.** Try moving the camera with two fingers, selecting units with one and holding a selected unit to open the command ring. Practice these gestures in a skirmish first.
->
-> [English](controls/simplified-en.md) · [العربية](controls/simplified-ar.md) · **[All 15 languages · Simplified and Advanced](controls/README.md)**
-
-> **Bring your own game files.** You need both *Generals* and *Zero Hour* from your PC installation. The APK does not include retail game data.
+> You need your own PC game files for **Generals** and **Zero Hour**. The download includes the Android engine and controls. You can play offline without an account. Online play requires a Google-linked profile.
 
 ## Start playing
 
-Use a **64-bit ARM phone** with **Android 7.0 or newer**, **Vulkan 1.1** and an up-to-date Android System WebView.
-
-1. **Copy both game folders** into one parent folder on your phone. Keep their contents and subfolders intact.
-2. **[Install the APK](https://github.com/xlucu/Generals-Delta/releases/latest/download/HQ-General.apk)** and open Generals Δ. Tap **Choose game folder**, select the parent folder and allow access. Let the first import finish.
-3. **Learn the controls** in **Android settings → Controls → Guide: Simplified → Read offline**. Start with the camera, unit selection and command ring. You can play offline without an account.
-
-<details>
-<summary><strong>Updating from a previous release or a test build?</strong></summary>
-
-Install the APK over the previous public release. Keep your app data. The download still uses the filename <code>HQ-General.apk</code> so existing links continue to work.
-
-The separate online test app keeps its own saves and sign-in key. Check your profile access in the new app before removing a test installation. If Google linking is available, make sure your profile shows <strong>Google linked</strong> before relying on it for recovery.
-
-</details>
-
-## Play together
-
-Open **Multiplayer → Online** on each phone. Use the same release, map and game data. The lobby connects Android players directly from the game without an external VPN. PC cross-play is unavailable.
-
-| Play style | How to start |
+| What you need | Requirement |
 | --- | --- |
-| **With friends** | Tap **Create room**, choose 2–8 seats and set an optional password. Share the eight-character code privately. Friends tap **Join by code**. |
-| **Casual or ranked 1v1** | Open **Quick play** and select at least 8 of 12 maps. Guests can play casual matches. Sign in for ranked play and monthly and all-time standings. |
-| **Team voice** | Tap the microphone beside the aircraft. Teammates select **My team** on the same numbered team. Choose **Everyone** to talk with opponents on that channel. Tap again to mute. |
-| **Local network** | On the same LAN, open **Multiplayer → Network**. |
+| Phone | 64-bit ARM, Android 7.0 or later |
+| Graphics and interface | Vulkan 1.1 and an up-to-date Android System WebView |
+| Game files | Both original PC game folders, together inside a single parent folder |
+| Online | Internet, Google sign-in and the same game version on every phone. Android multiplayer only. |
 
-**Lost connection?** Keep the match open. Your phone can retry for up to 45 seconds from the last confirmed progress. Recovery depends on the network and available orders. A unanimous removal vote can end the wait early. [Read the multiplayer guide →](ONLINE.md)
+**First installation** · Copy the two folders to your phone. Install **HQ-General.apk**, open the game, tap **Choose game folder** and select their parent folder. Keep the originals in place until import finishes.
 
-## Command by touch
+**Updating 1.1.0** · Install the public APK over the existing public app. Keep your data. Let the game finish preparing its files on first launch. Keep a backup of any saves you want to revisit. Compatibility with older saves and replays is unverified. A separate test installation has its own files and sign-in state.
 
-<img align="right" src="brand/mark.png" width="108" alt="Generals Δ Humvee app icon">
+**Before your first match** · Practice in a skirmish. Drag with two fingers to move the camera, select a unit with one finger and hold a selected unit to open the command ring. [Read the touch guide in your language](controls/README.md).
 
-Draw a route for your army, hold a production button to queue units, or steer a selected Humvee with the joystick. Hold a number for **0.25 seconds** at the default speed to assign a group. Tap it to recall the group.
+## The Command Update
 
-[Read both touch guides in all 15 languages](controls/README.md) or use the illustrated guides offline. Open **Android settings → Controls** to edit gestures or save a guide as a PDF.
+[![Blue lobby with a room browser, player list and chat](brand/lobby-en.jpg)](ONLINE.md)
 
-<details>
-<summary><strong>Display, language, maps and maintenance</strong></summary>
-
-| Android settings | What you can change |
+| Choose your next match | How it works |
 | --- | --- |
-| **Display** | Adjust the view, split-screen layout, frame rate and thermal settings. Rendering can target 60 FPS while simulation runs at 30 updates per second. Large battles can slow down. |
-| **Language** | Follow the system language or choose one of 15 languages. Restart for in-game text and fonts. Reconnection notices follow your selection. Most lobby controls use English or Arabic. |
-| **Controls** | Customize keyboard and mouse controls and save up to three production groups per building type for each army. |
-| **Play online** | Read the in-app multiplayer guide in your language. |
-| **Add a map** | Import a skirmish map or ZIP map pack. |
-| **Game maintenance** | Schedule a file check and repair on the next launch or export a diagnostic report. |
+| [Browse rooms](ONLINE.md) | Search by name, map or player. Filter open seats and compare cash, superweapon rules and waiting times before joining. |
+| [Quick play](RANKED.md) | Pick casual or ranked 1v1. Touch players can choose a touch-only search and decide whether to accept mixed controls. |
+| [Download maps](MAPS.md) | Select separate map pools for casual and ranked play. Approved maps and previews can arrive in the background. Downloads may use mobile data. |
+| [Customize your controls](controls/README.md) | Move, resize or fade touch buttons. Recall groups, combine selections or play with a mouse, keyboard or both. |
+| [Watch a battle](SPECTATOR.md) | Zoom out, compare two armies or hide the panels. Observers and defeated players share their own voice channel. |
+| [Read all 65 gameplay changes](PATCH-NOTES.md) | Check what changed for the Microwave Tank, Helix and other units. The Android version is 1.2.0. The community patch it adapts is 1.1.0. |
 
-</details>
+<table>
+<tr><td width="50%"><a href="brand/filters.jpg"><img alt="Room filters" src="brand/filters.jpg"></a><br><strong>Find a room</strong></td><td width="50%"><a href="brand/room.jpg"><img alt="Match setup" src="brand/room.jpg"></a><br><strong>Choose armies and teams</strong></td></tr>
+<tr><td><a href="brand/quick-match.jpg"><img alt="Quick play menu" src="brand/quick-match.jpg"></a><br><strong>Choose a queue</strong></td><td><a href="brand/map-pool.jpg"><img alt="Quick play map selection" src="brand/map-pool.jpg"></a><br><strong>Pick your maps</strong></td></tr>
+</table>
 
-## Community
+The images and silent preview show the Android lobby with sample rooms, names and latency values. [View the Arabic lobby](brand/lobby-ar.jpg).
 
-> I started this project because I love *Zero Hour* and wanted to play it on my phone. — **Xlucu**
+## Guides and support
 
-**Server capacity.** We estimate that our current free hosting can support **around 50 online matches per day across all players**, assuming 30-minute 1v1 games. Longer matches, larger rooms and voice relayed through the server can reduce that number.
+[Touch controls in 15 languages](controls/README.md) · [Online play](ONLINE.md) · [FAQ](FAQ.md) · [Roadmap](ROADMAP.md) · [Version history](CHANGELOG.md)
 
-If you can provide hosting, [email Xlucu](mailto:xlucugamer@gmail.com) with the available regions, bandwidth and duration. Hosting support gives no in-game advantages.
+If a connection drops, **keep the game open**. The [ranked recovery rules](RANKED.md#disconnects) explain how a 45-second recovery window works and when a match has no rating change.
 
-[Report a problem](https://github.com/xlucu/Generals-Delta/issues/new/choose) with your phone model, Android version, game version and steps to reproduce it. Keep room codes, passwords and account details private.
+[Report a technical issue](https://github.com/xlucu/Generals-Delta/issues/new/choose) with your phone model, Android version, game version and steps to reproduce it. GitHub issues are public. Use the in-game support panel for account reports and appeals. Keep login details, private messages and room codes out of screenshots.
+
+## Help with server hosting
+
+The lobby runs on shared hosting with a daily request allowance. If the app confirms that the allowance is exhausted, it displays the reset time in your time zone. [How to reconnect](FAQ.md#online-play).
+
+Can you provide server capacity for the project? [Contact Xlucu about hosting](mailto:xlucugamer@gmail.com?subject=Generals%20Delta%20hosting) with the region, bandwidth and duration. Leave out passwords, access keys and private account information. Contributing is optional and gives no in-game advantage.
 
 ## Source and credits
 
-The [latest release](https://github.com/xlucu/Generals-Delta/releases/latest) includes the signed app, **[HQ-General-source.zip](https://github.com/xlucu/Generals-Delta/releases/latest/download/HQ-General-source.zip)** with the matching engine source and `BUILD.md`, and [SHA256SUMS.txt](https://github.com/xlucu/Generals-Delta/releases/latest/download/SHA256SUMS.txt). GitHub’s automatic archives contain this documentation and artwork only.
+The [release](https://github.com/xlucu/Generals-Delta/releases/tag/v1.2.0-android.1) includes the signed app and [HQ-General-source.zip](https://github.com/xlucu/Generals-Delta/releases/download/v1.2.0-android.1/HQ-General-source.zip) with corresponding client and engine sources and build instructions. Download both files for a local build. The automatic GitHub source archives contain this documentation and artwork.
 
-Xlucu leads the Android adaptation. It builds on Electronic Arts’ released engine, community ports and [contributions from other developers](CREDITS.md). Generals Δ is a free, independent, non-commercial project. Original game assets and trademarks belong to their respective owners. **EA has not endorsed and does not support this product.**
+Generals Δ builds on the released engine and [community contributions](CREDITS.md). It is free and independent. Original game assets and trademarks belong to their respective owners. **EA has not endorsed and does not support this product.**
 
-[Changelog](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Credits](CREDITS.md) · [Engine license and EA additional terms](LICENSE.md) · [Third-party notices](THIRD-PARTY-NOTICES.md)
+[Privacy](PRIVACY.md) · [Credits](CREDITS.md) · [Engine license and EA additional terms](LICENSE.md) · [Third-party notices](THIRD-PARTY-NOTICES.md)

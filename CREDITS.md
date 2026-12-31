@@ -9,6 +9,12 @@
 - **Localization** — [MYSOREZ's Android port](https://github.com/MYSOREZ/GeneralsZH-Android-Port) for language resources. Font licenses and provenance are included with the application.
 - **Runtime libraries** include SDL, SDL_image, FreeType, OpenAL Soft, GameSpy SDK, GLM and FFmpeg. The startup movie is imported from the player's PC files. ZeroTier One is an independent networking app.
 
+## The Command Update · 1.2.0
+
+Thanks to **TheSuperHackers**, including **Stubbjax**, **bobtista**, **tintinhamans** and the other contributors to [GeneralsGamePatch2](https://github.com/TheSuperHackers/GeneralsGamePatch2/compare/1.0.1...1.1.0). The [65-item change list](PATCH-NOTES.md) follows the [Generals Online announcement](https://www.generals.online/updates/121826) and links the individual contributions. The Demo sound correction includes [the follow-up to the original fix](https://github.com/TheSuperHackers/GeneralsGamePatch2/pull/224).
+
+The mobile adaptation applies the changes during import of player-supplied data. The Helix's initial bomb readiness also required Android engine work. The upstream patch and this Android application have independent version numbers.
+
 ## Generals Online
 
 Thank you to [Community Outpost and the Generals Online contributors](https://www.generals.online/about). Two engine fixes by **tintinhamans** were already present in the previous Android release and remain in this version.

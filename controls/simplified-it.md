@@ -1,17 +1,30 @@
 # Guida al tocco - Semplificato
 
-[Tutte le lingue](README.md) · [Avanzato](advanced-it.md) · Generals Δ 1.1.0
+[Tutte le lingue](README.md) · [Avanzato](advanced-it.md) · Generals Δ 1.2.0
 
 > [!IMPORTANT]
 > Ti consigliamo vivamente di leggere questa guida prima della prima partita. In modalità Schermaglia, esercitati a muovere la visuale, selezionare le unità e aprire il menu radiale.
 
-[Fotocamera](#guide-1) · [Selezione](#guide-4) · [Alone e cancellazione](#guide-9) · [Gruppi di controllo](#guide-12) · [Guidare un Humvee](#drive)
+[Fotocamera](#guide-1) · [Selezione](#guide-4) · [Alone e cancellazione](#guide-9) · [Gruppi di controllo](#guide-12) · [Guidare un Humvee](#drive) · [Disposizione pulsanti](#layout)
 
 ## Prima di iniziare
 
 Apri Impostazioni > Comandi > Guida: Semplificato o Avanzato. Scegli la lingua, quindi Leggi offline o Salva PDF. I manuali descrivono i profili fissi; Comandi applicati mostra la configurazione attiva e gli ordini dell'oggetto selezionato. La lingua della guida non cambia le voci.
 
 <a name="guide-1"></a>
+
+<a name="layout"></a>
+
+## Disposizione pulsanti
+
+**Impostazioni Android → Comandi → Disposizione pulsanti**
+
+Trascina un pulsante per spostarlo e usa due dita per ridimensionarlo. Separa i numeri per posizionarli singolarmente, poi salva. Puoi ripristinare un pulsante o l’intera disposizione per l’orientamento attuale.
+
+- **Dimensioni** · 50–200%
+- **Opacità** · 0–100%
+- **Separa numeri** ↔ **Raggruppa numeri**
+- **Ripristina pulsante** · **Ripristina tutto** · **Salva**
 
 ## Fotocamera
 
@@ -119,6 +132,22 @@ Nell'alone compaiono solo i comandi supportati dalle unità selezionate. Un doze
 
 I numeri dei gruppi 1–10 e + rimangono disponibili senza selezione. Salva una fabbrica di carri armati su un numero per richiamarla e addestrare rapidamente le unità. Il 10 visualizzato rappresenta il gruppo originale 0.
 
+### Gruppi di controllo · 1–10
+
+**Impostazioni Android → Comandi → Gruppi di controllo 1–10**
+
+Tocca un numero per assegnargli un ruolo. La prima opzione assegna una sola unità o edificio senza numero. La seconda seleziona ogni volta tutte le unità del tipo scelto.
+
+**Scegli unità ed edifici**
+
+Scegli esercito, generale e numero. Imposta da 1 a 99 per tipo oppure **∞** per selezionare tutti gli elementi corrispondenti. Con una quantità fissa, al richiamo il gruppo può essere completato con le unità disponibili senza produrne altre.
+
+- **− / +** · 1–99
+- **∞** · Tutti del tipo
+- **↻** · Rimpiazza le perdite al richiamo
+
+In partita, tieni premuto il numero con una selezione per assegnarla o senza selezione per liberarlo. Il nuovo ruolo si attiva quando il numero è libero o l’intero gruppo è perso.
+
 ## Unità da combattimento e aerei
 
 **Gesto:** Tocca il pulsante Esercito una volta per le unità sullo schermo o due volte entro 350 ms per l'intera mappa. Utilizza il pulsante Aereo allo stesso modo. Entrambi i pulsanti funzionano senza una selezione esistente.
@@ -129,11 +158,11 @@ I numeri dei gruppi 1–10 e + rimangono disponibili senza selezione. Salva una 
 
 ## Modalità di addizione
 
-**Gesto:** Tocca + accanto ai gruppi, quindi tocca le unità o i numeri dei gruppi per aggiungerli. Tocca di nuovo + per uscire dalla modalità di aggiunta. Indietro annulla le anteprime e cancella la selezione.
+Tocca + accanto ai gruppi, quindi tocca le unità o i numeri dei gruppi per aggiungerli. Tocca di nuovo + per uscire dalla modalità di aggiunta. Indietro annulla le anteprime e cancella la selezione.
 
-**Risultato:** Mentre + è attivo, le prese sul terreno vuoto non impartiscono ordini di movimento.
+Mentre + è attivo, le prese sul terreno vuoto non impartiscono ordini di movimento.
 
-**Esempio:** Aggiungi due soldati al carro armato selezionato, quindi disattiva +.
+Seleziona il gruppo 1, attiva **+** e tocca 2. Entrambi i gruppi restano selezionati. Disattiva **+** prima di dare un ordine sul terreno.
 
 ## Punto di produzione e di raduno
 
@@ -203,9 +232,9 @@ Seleziona almeno un Humvee. Puoi aggiungere solo ambulanze alla selezione. Tocca
 
 ## Preset di produzione
 
-**Gesto:** Salva fino a tre preimpostazioni per esercito e tipo di fabbrica nelle impostazioni; modificare l'ordine del tipo, i conteggi e il nome. Tocca una preimpostazione salvata nella fabbrica selezionata.
+Apri Gruppi di produzione in Comandi o premi rapidamente Volume + 4 volte in partita. Cambia generale o edificio in alto. Regola le quantità con +/− (tieni premuto per ripetere). Ritratto per i dettagli, matita per rinominare. Riordina e salva. Tocca per produrre o tieni premuto per modificare. Fondi e coda limitano l’ordine. In verticale, se entrambe le righe sono piene, cerca Stop in alto nel pannello del bulldozer o dell’operaio.
 
-**Risultato:** Le richieste legali possono essere accettate parzialmente, nell'ordine salvato; non è prevista alcuna ridistribuzione o nuovo tentativo automatico.
+Le richieste legali possono essere accettate parzialmente, nell'ordine salvato; non è prevista alcuna ridistribuzione o nuovo tentativo automatico.
 
 ## Controlli personalizzati
 
@@ -215,19 +244,23 @@ Seleziona almeno un Humvee. Puoi aggiungere solo ambulanze alla selezione. Tocca
 
 ## Tastiera e mouse
 
-**Gesto:** Selezionali nelle impostazioni di controllo dopo la connessione. Il tedesco Leikeze QWERTZ è indipendente dalla lingua del gioco. Utilizzare la tabella dei tasti di scelta rapida applicata; non scambiare Y e Z due volte.
+Impostazioni Android → Comandi → Tastiera e mouse. Scegli il generale, l’edificio o l’unità e poi il comando. Tocca una lettera A–Z o premi il tasto. Se richiesto, conferma lo scambio. Scegli tocco, mouse, tastiera o entrambi. Con entrambi nascondi i pulsanti Android per la barra PC con microfono. Assegna separatamente i pulsanti laterali 4 e 5 del mouse ai comandi globali.
 
-**Risultato:** La perdita del dispositivo rilascia gli input trattenuti e i trascinamenti non impegnati, tornando ai controlli touch salvati senza inviare Stop. La riconnessione non seleziona automaticamente l'hardware.
+Lo scollegamento rilascia i tasti. Con un dispositivo resta il tocco. Si riattivano solo i tipi consentiti all’inizio.
 
-**Esempio:** Dopo la disconnessione del mouse, continuare toccando e riselezionare manualmente l'hardware quando ritorna.
+Scorri gli elenchi con la rotella. Da spettatore trascina col tasto destro per interrompere l’inseguimento e muovere la visuale.
 
 ## Chat e disconnessioni
 
-In multigiocatore tocca il fumetto, scegli Tutti o Alleati, scrivi e invia. Chiudi o Indietro chiude l'immissione. La schermata di disconnessione ha chat e pulsanti di voto propri; Indietro chiude prima la sua immissione. Un giocatore disconnesso potrebbe non ricevere messaggi. Gruppi e contatori diagnostici sono nascosti su quella schermata. Le misurazioni non provano chi abbia causato il problema.
+Per giocare online devi collegare il profilo a un account Google. Quando richiesto, scegli il nome che vedranno gli altri giocatori (massimo 20 caratteri). In multigiocatore tocca il fumetto, scegli Tutti o Alleati, scrivi e invia. Chiudi o Indietro chiude l'immissione. La schermata di disconnessione ha chat e pulsanti di voto propri; Indietro chiude prima la sua immissione. Un giocatore disconnesso potrebbe non ricevere messaggi. Gruppi e contatori diagnostici sono nascosti su quella schermata. Le misurazioni non provano chi abbia causato il problema.
+
+In orizzontale, la chat è sotto l’elenco dei giocatori, accanto alla tabella delle stanze. Se lo spazio in altezza è ridotto, le righe si dispongono in due gruppi affiancati. In verticale, cambia scheda. Tocca un titolo per espandere il pannello e Indietro per tornare. Trascina il divisore per ridimensionare o toccalo due volte per ripristinare le dimensioni. Scorri o cerca per stanza, mappa o giocatore, poi ordina o filtra. Nei nomi abbreviati hanno priorità le sigle come 3v3 e FFA.
+
+[Online](../ONLINE.md) · [Maps](../MAPS.md) · [Ranked](../RANKED.md) · [Observer](../SPECTATOR.md)
 
 ## Tasti del telefono e menu
 
-Durante una partita in primo piano premi e rilascia Volume su tre volte entro 1,2 secondi per aprire la qualità della connessione. Ogni pressione dura al massimo 500 ms; tenere premuto non vale. Il volume continua a funzionare normalmente. Indietro chiude prima questo pannello. Trascina le liste verticalmente per scorrerle senza selezionare; tocca una riga per sceglierla. Le guide scorrono verticalmente.
+Durante una partita in primo piano premi e rilascia Volume su tre volte entro 1,6 secondi per aprire la qualità della connessione. Ogni pressione dura al massimo 500 ms; tenere premuto non vale. Il volume continua a funzionare normalmente. Indietro chiude prima questo pannello. Trascina le liste verticalmente per scorrerle senza selezionare; tocca una riga per sceglierla. Le guide scorrono verticalmente. Tab apre e chiude l’elenco dei giocatori. Premi F10 o tre volte Volume + in 1,6 s per ping e dettagli. Quattro pressioni rapide aprono i gruppi di produzione. Un trattino indica dati assenti. Gli FPS altrui dipendono dal server.
 
 ## Abilità del generale
 
@@ -236,7 +269,7 @@ Tocca il pulsante stella per aprire le abilità del tuo comandante militare. Toc
 ## Aggiungi mappa
 
 1. Salva il file .map o .zip sul telefono. Lascia immagini e altri file della mappa insieme nello ZIP.
-2. Nel gioco apri le impostazioni Android e tocca Aggiungi mappa.
+2. Impostazioni Android / Strumenti / Aggiungi mappa
 3. In Download, tieni premuto un file per selezionare più mappe oppure scegli uno ZIP. Metti ogni mappa con i suoi file in una cartella separata nello ZIP.
 4. Quando compare il nome, chiudi e riapri il gioco. Scegli Schermaglia e seleziona la mappa.
 

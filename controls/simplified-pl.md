@@ -1,17 +1,30 @@
 # Przewodnik dotykowy - Uproszczony
 
-[Wszystkie języki](README.md) · [Zaawansowany](advanced-pl.md) · Generals Δ 1.1.0
+[Wszystkie języki](README.md) · [Zaawansowany](advanced-pl.md) · Generals Δ 1.2.0
 
 > [!IMPORTANT]
 > Zdecydowanie zalecamy przeczytanie tego poradnika przed pierwszym meczem. W trybie potyczki poćwicz przesuwanie kamery, zaznaczanie jednostek i otwieranie menu kołowego.
 
-[Kamera](#guide-1) · [Wybór](#guide-4) · [Aureola i anulowanie](#guide-9) · [Grupy kontrolne](#guide-12) · [Prowadzenie Humvee](#drive)
+[Kamera](#guide-1) · [Wybór](#guide-4) · [Aureola i anulowanie](#guide-9) · [Grupy kontrolne](#guide-12) · [Prowadzenie Humvee](#drive) · [Układ przycisków](#layout)
 
 ## Przed rozpoczęciem
 
 Otwórz Ustawienia > Sterowanie > Poradnik: Uproszczony lub Zaawansowany. Wybierz język, potem czytanie offline lub zapis PDF. Poradniki opisują gotowe profile; Zastosowane sterowanie pokazuje aktywne przypisania i rozkazy wybranego obiektu. Język poradnika nie zmienia głosów.
 
 <a name="guide-1"></a>
+
+<a name="layout"></a>
+
+## Układ przycisków
+
+**Ustawienia Androida → Sterowanie → Układ przycisków**
+
+Przeciągnij przycisk i zmień jego rozmiar dwoma palcami. Rozdziel cyfry, aby ustawić każdą osobno, i zapisz zmiany. Możesz zresetować jeden przycisk lub cały układ dla bieżącej orientacji ekranu.
+
+- **Rozmiar** · 50–200%
+- **Krycie** · 0–100%
+- **Rozdziel cyfry** ↔ **Grupuj cyfry**
+- **Resetuj przycisk** · **Resetuj wszystko** · **Zapisz**
 
 ## Kamera
 
@@ -119,6 +132,22 @@ W aureoli pojawiają się tylko polecenia obsługiwane przez wybrane jednostki. 
 
 Numery grup 1–10 i + pozostają dostępne bez możliwości wyboru. Zapisz fabrykę czołgów pod wybranym numerem, aby ją przywołać i szybko szkolić jednostki. Wyświetlana liczba 10 reprezentuje pierwotną grupę 0.
 
+### Grupy sterowania · 1–10
+
+**Ustawienia Androida → Sterowanie → Grupy sterowania 1–10**
+
+Dotknij numeru i wybierz rolę. Pierwsza opcja przypisuje numer jednej jednostce lub budowli bez numeru. Druga za każdym razem wybiera wszystkie jednostki danego typu.
+
+**Wybierz jednostki i budynki**
+
+Wybierz armię, generała i numer. Dla każdego typu ustaw od 1 do 99 lub **∞**, aby wybrać wszystkie pasujące obiekty. Przy stałej liczbie uzupełnianie strat podczas przywołania grupy wykorzystuje dostępne jednostki bez produkowania nowych.
+
+- **− / +** · 1–99
+- **∞** · Wszystkie tego typu
+- **↻** · Uzupełniaj straty przy wywołaniu
+
+Przytrzymaj numer, by przypisać zaznaczenie na tę bitwę. Przytrzymanie bez zaznaczenia zwalnia numer. Nowa rola działa po zwolnieniu numeru lub utracie całej grupy.
+
 ## Jednostki bojowe i samoloty
 
 **Gest:** Naciśnij raz przycisk Armia dla jednostek na ekranie lub dwa razy w ciągu 350 ms dla całej mapy. Użyj przycisku Samolot w ten sam sposób. Obydwa przyciski działają bez istniejącego wyboru.
@@ -129,11 +158,11 @@ Numery grup 1–10 i + pozostają dostępne bez możliwości wyboru. Zapisz fabr
 
 ## Tryb dodawania
 
-**Gest:** Stuknij + obok grup, a następnie stuknij jednostki lub numery grup, aby je dodać. Stuknij ponownie +, aby opuścić tryb dodawania. Wstecz anuluje podgląd i czyści wybór.
+Stuknij + obok grup, a następnie stuknij jednostki lub numery grup, aby je dodać. Stuknij ponownie +, aby opuścić tryb dodawania. Wstecz anuluje podgląd i czyści wybór.
 
-**Wynik:** Kiedy + jest aktywne, dotknięcia pustej ziemi nie wydają rozkazów ruchu.
+Kiedy + jest aktywne, dotknięcia pustej ziemi nie wydają rozkazów ruchu.
 
-**Przykład:** Dodaj dwóch żołnierzy do wybranego czołgu, a następnie wyłącz +.
+Wybierz grupę 1, włącz **+** i stuknij 2. Obie grupy pozostaną zaznaczone. Wyłącz **+** przed wydaniem rozkazu na mapie.
 
 ## Punkt produkcyjny i zborny
 
@@ -203,9 +232,9 @@ Zaznacz co najmniej jeden pojazd Humvee. Do zaznaczenia możesz dodać tylko amb
 
 ## Presety produkcyjne
 
-**Gest:** Zapisz w ustawieniach do trzech ustawień wstępnych na armię i typ fabryki; edytuj kolejność typu, liczbę i nazwę. Stuknij zapisane ustawienie wstępne w wybranej fabryce.
+Otwórz grupy produkcji w ustawieniach sterowania lub szybko naciśnij przycisk zwiększania głośności 4 razy w grze. Zmień generała lub budynek u góry. Ustaw liczbę przyciskami +/−, przytrzymaj, aby powtórzyć. Portret pokazuje szczegóły, ołówek zmienia nazwę. Ustal kolejność i zapisz. Dotknij, by produkować, lub przytrzymaj, by edytować. Liczą się środki i kolejka. W pionie, gdy oba rzędy są pełne, szukaj przycisku Stop w nagłówku panelu spychacza lub robotnika.
 
-**Wynik:** Dozwolone zlecenia mogą zostać przyjęte częściowo, w zapisanej kolejności. Nie są automatycznie ponawiane ani przekazywane do innej fabryki.
+Dozwolone zlecenia mogą zostać przyjęte częściowo, w zapisanej kolejności. Nie są automatycznie ponawiane ani przekazywane do innej fabryki.
 
 ## Niestandardowe elementy sterujące
 
@@ -215,19 +244,23 @@ Zaznacz co najmniej jeden pojazd Humvee. Do zaznaczenia możesz dodać tylko amb
 
 ## Klawiatura i mysz
 
-**Gest:** Wybierz je w ustawieniach sterowania po podłączeniu. Niemiecki Leikeze QWERTZ jest niezależny od języka gry. Użyj zastosowanej tabeli skrótów klawiszowych; nie zamieniaj dwukrotnie Y i Z.
+Ustawienia Androida → Sterowanie → Klawiatura i mysz. Wybierz generała, budynek lub jednostkę, a następnie rozkaz. Dotknij litery A–Z lub naciśnij klawisz. W razie potrzeby potwierdź zamianę. Wybierz dotyk, mysz, klawiaturę lub oba urządzenia. Z oboma ukryj przyciski Androida, aby włączyć pasek PC z mikrofonem. Przypisz osobne polecenia ogólne do bocznych przycisków myszy 4 i 5.
 
-**Wynik:** Utrata urządzenia zwalnia wstrzymane wejścia i niezatwierdzone przeciągnięcia, powracając do zapisanych elementów sterujących dotykiem bez wysyłania zatrzymania. Ponowne połączenie nie powoduje automatycznego wyboru sprzętu.
+Odłączenie zwalnia klawisze. Z jednym urządzeniem dotyk pozostaje aktywny. Wrócą tylko typy dozwolone na starcie.
 
-**Przykład:** Po odłączeniu myszy kontynuuj dotykiem i ręcznie wybierz ponownie sprzęt, gdy powróci.
+Kółko przewija listę. Obserwując, przeciągnij prawym przyciskiem, aby przerwać śledzenie i poruszać kamerą.
 
 ## Czat i rozłączenia
 
-W grze sieciowej dotknij dymka, wybierz Wszyscy lub Sojusznicy, wpisz i wyślij wiadomość. Zamknij lub Wstecz zamyka wpisywanie. Ekran rozłączenia ma własny czat i przyciski głosowania; Wstecz najpierw zamyka jego pole wpisywania. Rozłączony gracz może nie otrzymać wiadomości. Grupy i liczniki diagnostyczne są tam ukryte. Pomiary nie dowodzą winy konkretnego gracza.
+Gra online wymaga połączenia profilu z kontem Google. Po wyświetleniu prośby wybierz nazwę widoczną dla innych graczy (do 20 znaków). W grze sieciowej dotknij dymka, wybierz Wszyscy lub Sojusznicy, wpisz i wyślij wiadomość. Zamknij lub Wstecz zamyka wpisywanie. Ekran rozłączenia ma własny czat i przyciski głosowania; Wstecz najpierw zamyka jego pole wpisywania. Rozłączony gracz może nie otrzymać wiadomości. Grupy i liczniki diagnostyczne są tam ukryte. Pomiary nie dowodzą winy konkretnego gracza.
+
+W poziomie obok tabeli pokoi znajduje się lista graczy, a pod nią czat. Przy małej wysokości ekranu wiersze tworzą dwie grupy obok siebie. W pionie przełączaj karty. Dotknij nagłówka, by powiększyć panel, a potem Wstecz, by wrócić. Przeciągnij separator, aby zmienić rozmiar, lub stuknij go dwa razy, aby przywrócić ustawienia. Przewijaj lub szukaj pokoju, mapy albo gracza. Sortuj lub filtruj wyniki. Przy skracaniu nazw pierwszeństwo mają oznaczenia takie jak 3v3 i FFA.
+
+[Online](../ONLINE.md) · [Maps](../MAPS.md) · [Ranked](../RANKED.md) · [Observer](../SPECTATOR.md)
 
 ## Przyciski telefonu i menu
 
-Podczas meczu z grą na pierwszym planie trzykrotnie naciśnij i puść zwiększanie głośności w ciągu 1,2 sekundy, aby otworzyć jakość połączenia. Każde naciśnięcie najwyżej 500 ms; przytrzymanie się nie liczy. Głośność nadal się zmienia. Wstecz najpierw zamyka ten panel. Pionowe przeciąganie list przewija bez wyboru; dotknięcie wybiera wiersz. Poradniki przewijają się pionowo.
+Podczas meczu z grą na pierwszym planie trzykrotnie naciśnij i puść zwiększanie głośności w ciągu 1,6 sekundy, aby otworzyć jakość połączenia. Każde naciśnięcie najwyżej 500 ms; przytrzymanie się nie liczy. Głośność nadal się zmienia. Wstecz najpierw zamyka ten panel. Pionowe przeciąganie list przewija bez wyboru; dotknięcie wybiera wiersz. Poradniki przewijają się pionowo. Tab otwiera i zamyka listę graczy. Naciśnij F10 lub trzy razy zwiększ głośność w ciągu 1,6 s, by zobaczyć ping i szczegóły. Cztery szybkie naciśnięcia otwierają grupy produkcji. Kreska oznacza brak pomiaru. FPS innych graczy wymaga obsługi serwera.
 
 ## Zdolności generała
 
@@ -236,7 +269,7 @@ Naciśnij przycisk gwiazdki, aby otworzyć umiejętności dowódcy wojskowego. K
 ## Dodaj mapę
 
 1. Zapisz plik .map lub .zip w telefonie. Obrazy i pozostałe pliki mapy zachowaj razem w ZIP.
-2. W grze otwórz ustawienia Androida i wybierz Dodaj mapę.
+2. Ustawienia Androida / Narzędzia / Dodaj mapę
 3. W pobranych przytrzymaj plik i zaznacz kilka map lub wybierz ZIP. Każdą mapę i jej pliki umieść w osobnym folderze archiwum.
 4. Gdy pojawi się nazwa mapy, uruchom grę ponownie. Wybierz Potyczka i swoją mapę.
 

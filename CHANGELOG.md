@@ -1,8 +1,20 @@
 # Android release history
 
+## 1.2.0 · The Command Update
+
+[Release notes](RELEASE-NOTES.md) · [العربية](RELEASE-NOTES.md#العربية) · [Detailed changes to units and buildings](PATCH-NOTES.md)
+
+- Browse a redesigned lobby with room filters, a resizable player and chat area, and a separate portrait layout. The sign-in screen adds an animated valley scene and audio transitions.
+- A confirmed daily request limit shows the next reset in the phone’s time zone. Contact technical support by email from that notice. No message is sent automatically.
+- Online play requires a Google-linked profile. The lobby includes in-game support and reports. The Android guides explain how to restore a previously linked profile.
+- Customize button positions, scale and opacity. Separate the number row and add saved groups to a selection. Use touch, mouse, keyboard or both peripherals. Touch hosts can restrict their room and players can review mixed-control pairings.
+- Spectators can zoom out farther, inspect players and compare two armies. Defeated players join the observer channel with the microphone muted.
+- Choose maps separately for casual and ranked Quick play. Approved maps and previews can update without an app release. Ranked recovery distinguishes a verified single disconnect from a double disconnect.
+- Integrated 65 community gameplay changes. The first upgraded Helix bomb is immediately available. Each player can place up to five map signals. The game checks simulation compatibility before a match.
+
 ## 1.1.0 · Generals Δ for Android
 
-The first Android release with a built-in online lobby. See [the release notes](RELEASE-NOTES.md) and [community contributions](CREDITS.md#generals-online).
+The first Android release with a built-in online lobby. See [the 1.1.0 release notes](https://github.com/xlucu/Generals-Delta/releases/tag/v1.1.0-android.1) and [community contributions](CREDITS.md#generals-online).
 
 - HQ General now appears as **Generals Δ** with a Humvee icon and matching transparent home screen widget.
 - The skippable parachute intro now includes a voice and title card for “Generals Delta. Take command. Anywhere.” The original opening movie still comes from the player's game files.
