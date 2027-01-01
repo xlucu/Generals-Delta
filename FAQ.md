@@ -14,7 +14,7 @@ Keep the two original game folders together under one parent folder. In **Choose
 Keep it installed. Back up important saves, check which Google account is linked and install the new public APK over the public app. Let the importer finish. If asked, select your original files again. Save files created under older rules may not resume correctly after a balance update.
 
 **Why are there two icons, or why did Android refuse an update?**  
-A separate test build keeps its own storage. A linked player profile does not transfer local saves. Do not clear storage or remove the older installation to resolve an unexpected signing conflict. Check that you downloaded **Generals.apk** from [the public release](https://github.com/xlucu/Generals-Delta/releases/tag/v1.2.1-android.1) and report the exact error.
+A separate test build keeps its own storage. A linked player profile does not transfer local saves. Do not clear storage or remove the older installation to resolve an unexpected signing conflict. Check that you downloaded **Generals.apk** from [the public release](https://github.com/xlucu/Generals-Delta/releases/tag/v1.2.2-android.1) and report the exact error.
 
 ## Online play
 
@@ -39,6 +39,14 @@ Keep the match open on the same device and restore the connection. Closing the g
 Check microphone permission, bring the game to the foreground and make sure both players selected the same channel. If you were defeated and stayed to watch, enable voice again in the [spectator channel](SPECTATOR.md). It is isolated from active players.
 
 ## Controls and performance
+
+**Why do Leikeze 1.6 and Legionnaire 1.5 look the same?**
+
+They share the same standard command keys. Each preset has its own saved edits. [Compare the presets](HOTKEYS.md) and try Classic to see the original English keys.
+
+**Can I keep touch buttons with a mouse and keyboard connected?**
+
+Yes. Turn on **Show Android buttons** under **Settings → Controls**. When only one device is active, touch buttons remain available. Android can still reserve some gestures on the edges.
 
 **Where do I learn the gestures?**  
 Open **Android settings → Controls** and read the simplified or advanced guide. Practise selecting units and moving the camera in a skirmish. If custom controls overlap, check the button layout and reset it if needed.
@@ -71,6 +79,14 @@ For a personal account question, a disputed result or a player report, use **Pla
 
 **انقطع الاتصال أو توقف الصوت، ماذا أفعل؟**  
 اترك المباراة مفتوحة على الجهاز نفسه وأعد الاتصال. راجع [قواعد المصنّف](RANKED.md#العربية) قبل الخروج. للصوت تأكد من إذن الميكروفون واختيار القناة نفسها. إذا خسرت وتابعت [المشاهدة](SPECTATOR.md#العربية) افتح الميكروفون مجددًا على قناة المشاهدين.
+
+**لماذا تتشابه اختصارات Leikeze 1.6 وLegionnaire 1.5؟**
+
+تتطابق اختصارات الأوامر الأساسية في هذين النموذجين. يمكنك حفظ تعديلات مستقلة لكل منهما. [قارن بين النماذج](HOTKEYS.md#العربية) وجرّب النموذج الكلاسيكي لاستعادة اختصارات اللعبة الإنجليزية الأصلية.
+
+**هل يمكنني إبقاء أزرار اللمس مع الفأرة ولوحة المفاتيح؟**
+
+نعم. فعّل **إظهار أزرار أندرويد** من **الإعدادات ← التحكم**. تبقى أزرار اللمس متاحة عند استخدام جهاز إدخال واحد. قد يحتفظ أندرويد ببعض إيماءات الحواف.
 
 **كيف أضبط التحكم والأداء؟**  
 افتح إعدادات أندرويد ثم التحكم واختر الدليل المبسّط أو المتقدّم. جرّب الإيماءات في مناوشة وأعد ضبط أماكن الأزرار عند الحاجة. معدل الإطارات المحدّد هدف وقد ينخفض عند ارتفاع الحرارة أو ازدحام المعركة بالوحدات.

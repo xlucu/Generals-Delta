@@ -9,6 +9,12 @@
 - **Localization** — [MYSOREZ's Android port](https://github.com/MYSOREZ/GeneralsZH-Android-Port) for language resources. Font licenses and provenance are included with the application.
 - **Runtime libraries** include SDL, SDL_image, FreeType, OpenAL Soft, GameSpy SDK, GLM and FFmpeg. The startup movie is imported from the player's PC files. ZeroTier One is an independent networking app.
 
+## Command hotkeys
+
+Classic follows the original English Zero Hour command keys. Thank you to **Leikeze** and **Legionnaire** for the community presets. Generals Δ keeps its existing Leikeze German ZH 1.5 assignments. The English presets follow the Zero Hour key assignments distributed by [GenPatcher](https://legi.cc/genpatcher/). Their version names come from the [GenPatcher changelog](https://www.moddb.com/mods/genpatcher/downloads/genpatcher-v208).
+
+The Android preset table contains command identifiers and key assignments. The game reads unit names and icons from the player's own files. [Compare the presets](HOTKEYS.md).
+
 ## The Command Update · 1.2.0
 
 Thanks to **TheSuperHackers**, including **Stubbjax**, **bobtista**, **tintinhamans** and the other contributors to [GeneralsGamePatch2](https://github.com/TheSuperHackers/GeneralsGamePatch2/compare/1.0.1...1.1.0). The [65-item change list](PATCH-NOTES.md) follows the [Generals Online announcement](https://www.generals.online/updates/121826) and links the individual contributions. The Demo sound correction includes [the follow-up to the original fix](https://github.com/TheSuperHackers/GeneralsGamePatch2/pull/224).

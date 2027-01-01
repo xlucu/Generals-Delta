@@ -1,9 +1,11 @@
-# Generals Δ 1.2.0 · Touch controls
+# Generals Δ · Controls
 
 > [!IMPORTANT]
 > **We strongly recommend reading the guide before your first match.** Choose your language below and practice in a skirmish before joining an online room.
 
 **Simplified** starts with the camera and unit selection. **Advanced** starts with custom controls, the command ring and routes. Both cover the same actions. If you have changed a gesture, check **Android settings → Controls → Applied controls** in the game.
+
+**Playing with a keyboard?** [Compare command hotkeys and save a custom preset](../HOTKEYS.md) · [اختصارات الأوامر حسب الجيش والوحدة](../HOTKEYS.md#العربية).
 
 ## Try this in a skirmish
 
@@ -49,6 +51,6 @@
 
 In the game, go to **Android settings → Controls**, open **Guide: Simplified** or **Guide: Advanced**, choose your language and tap **Read offline** or **Save PDF locally**.
 
-These guides cover Generals Δ 1.2.0. If you have customized the hold time, check **Applied controls** for the setting on this phone.
+The touch guides cover gestures introduced in earlier releases. See [command hotkeys](../HOTKEYS.md) for the keyboard options in 1.2.2. If you have customized the hold time, check **Applied controls** for the setting on this phone.
 
 [Installation](../README.md) · [Multiplayer and voice](../ONLINE.md) · [Report a problem](https://github.com/xlucu/Generals-Delta/issues/new/choose)

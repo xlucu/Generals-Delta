@@ -17,7 +17,7 @@ body:
     id: build
     attributes:
       label: Generals Δ version
-      placeholder: "1.2.1, public release"
+      placeholder: "1.2.2, public release"
     validations:
       required: true
   - type: dropdown

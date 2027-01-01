@@ -1,8 +1,17 @@
 # Android release history
 
+## 1.2.2 · Command hotkeys and input fixes
+
+[Release notes](RELEASE-NOTES.md) · [العربية](RELEASE-NOTES.md#العربية) · [Hotkey guide](HOTKEYS.md)
+
+- Preview four command presets by army and unit, or save a custom copy of each. The previous German preset remains the default.
+- Use the PC panel with a mouse and keyboard, keep the microphone available and turn touch buttons back on when needed.
+- Prevent a mouse click from ordering the same unit twice through the touch input path. Recover from interrupted selections and keep construction controls at their usual size.
+- On Android 10 or later, the game requests priority for side drags while playing or watching. System and device limits still apply.
+
 ## 1.2.1 · Smaller Android download
 
-[Release notes](RELEASE-NOTES.md) · [العربية](RELEASE-NOTES.md#العربية)
+[Release on GitHub](https://github.com/xlucu/Generals-Delta/releases/tag/v1.2.1-android.1)
 
 - The signed APK is now 119.4 MB, down from 229.1 MB. It keeps both offline guides in all 15 languages. The guides and fonts share repeated data, and the animated background uses lossless WebP.
 - Download **Generals.apk** and install it over your existing public app. The Android package and signing certificate are unchanged.

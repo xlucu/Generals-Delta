@@ -1,4 +1,4 @@
-# Ranked 1v1 · Generals Δ 1.2.1
+# Ranked 1v1 · Generals Δ 1.2.2
 
 [العربية](#العربية) · [Lobby](ONLINE.md) · [Map selection](MAPS.md) · [Help](FAQ.md)
 
